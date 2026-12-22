@@ -1,0 +1,145 @@
+{
+  "_comment": "Fixed evaluation set for eval_summaries.py: 20 real news articles (GNews, 8 Dec 2026), 8 categories.",
+  "articles": [
+    {
+      "category": "world",
+      "source": "Rappler",
+      "title": "ICC states adopt resolution to mitigate or delay US sanctions",
+      "description": "The ICC says it would create a contact group of member states to engage non-member states 'with immediate priority given to engagement on lifting measures which are threatening the functioning of the court'",
+      "url": "https://www.rappler.com/world/europe/icc-states-resolution-mitigate-delay-us-sanctions/"
+    },
+    {
+      "category": "world",
+      "source": "The Standard (HK)",
+      "title": "Woman in her 20s killed in Tokyo train track fall, second fatal incident at station in days",
+      "description": "A woman in her 20s died after falling onto the tracks and being struck by an incoming train at JR Bakurocho Station in Tokyo early Tuesday, marking the second fatal track incident there in less than two weeks.",
+      "url": "https://www.thestandard.com.hk/world/article/350736/Woman-in-her-20s-killed-in-Tokyo-train-track-fall-second-fatal-incident-at-station-in-days"
+    },
+    {
+      "category": "business",
+      "source": "London Evening Standard",
+      "title": "Call off Christmas Tube strikes ‘double whammy,’ bosses urge RMT ahead of crunch ACAS talks",
+      "description": "Business chiefs warn of harm to capital’s shops and hospitality sector from walkouts on the London Underground during the Christmas period",
+      "url": "https://www.standard.co.uk/news/london/tube-strikes-business-urge-rmt-call-off-acas-talks-b1308038.html"
+    },
+    {
+      "category": "business",
+      "source": "Zawya",
+      "title": "Khazna hits key milestones on 300MW UAE AI data centre projects",
+      "description": "200MW of UAE-US AI campus completed",
+      "url": "https://www.zawya.com/en/projects/khazna-hits-key-milestones-on-300mw-uae-ai-data-centre-projects-2857716"
+    },
+    {
+      "category": "business",
+      "source": "The Motley Fool",
+      "title": "China Controls About 90% of Rare-Earth Magnets. 2 American Stocks Trying to Break That Grip Have Been Cut in Half or Worse.",
+      "description": "MP Materials and USA Rare Earth are leaning into geopolitical tensions to build their businesses.",
+      "url": "https://www.fool.com/investing/2026/12/08/china-controls-about-90-of-rare-earth-magnets-2-american-stocks-trying-to-break-that-grip-have-been-cut-in-half-or-worse/"
+    },
+    {
+      "category": "technology",
+      "source": "Tribune Online",
+      "title": "What to know as Reddit age verification restricts access for under-18s",
+      "description": "Reddit has introduced additional safety measures for teenagers using its platform globally, including age verification for restrictions on...",
+      "url": "https://tribuneonlineng.com/reddit-age-verification/"
+    },
+    {
+      "category": "technology",
+      "source": "Notebookcheck",
+      "title": "Ugreen launches safer 20,000mAh power bank with built-in cables and 45W fast charging in another country",
+      "description": "Ugreen has launched its Nexode Pro 20,000mAh 45W Power Bank in the UK. The new model comes with upgraded safety features designed to reduce the risk of explosions. It also includes two built-in USB-C cables, plus additional USB-C and USB-A ports.",
+      "url": "https://www.notebookcheck.net/Ugreen-launches-safer-20-000mAh-power-bank-with-built-in-cables-and-45W-fast-charging-in-another-country.1470603.0.html"
+    },
+    {
+      "category": "technology",
+      "source": "GLITCHED",
+      "title": "iStore Launches iPhone Finance in South Africa With 19% Interest",
+      "description": "Store has launched FinanceMe in South Africa, offering iPhones from R599 per month. Here’s how the 19% interest and missed-payment restrictions work.",
+      "url": "https://www.glitched.online/istore-launches-iphone-finance-in-south-africa-with-19-interest/"
+    },
+    {
+      "category": "science",
+      "source": "Aerospace Testing International",
+      "title": "UK research aircraft flights reveal electrical charge in clouds",
+      "description": "Researchers at the University of Reading used a modified jet and weather balloons to link cloud-top charge to droplet size",
+      "url": "https://www.aerospacetestinginternational.com/news/uk-research-aircraft-flights-reveal-electrical-charge-in-clouds.html"
+    },
+    {
+      "category": "science",
+      "source": "newsport daily",
+      "title": "Reef scientists luring crown-of-thorns starfish away from coral",
+      "description": "Reef scientists luring crown-of-thorns starfish away from coral",
+      "url": "https://www.newsport.com.au/2026/december/reef-scientists-luring-crown-of-thorns-starfish-away-from-coral"
+    },
+    {
+      "category": "science",
+      "source": "Arise News",
+      "title": "NASA Unveils First Images From Roman Space Telescope",
+      "description": "NASA's new observatory has captured 300 million stars in the Milky Way and detailed views of distant galaxies, showcasing its powerful imaging capabilities.",
+      "url": "https://www.arise.tv/nasa-unveils-first-images-from-roman-space-telescope/"
+    },
+    {
+      "category": "health",
+      "source": "Graphic Online",
+      "title": "Smoking cannabis probably causes cancer - WHO",
+      "description": "For the first time, the World Health Organisation (WHO) has determined that smoking cannabis is \"probably carcinogenic to humans\" – meaning it has the potential to contribute to cancer developing.",
+      "url": "https://www.graphic.com.gh/news/general-news/smoking-cannabis-probably-causes-cancer-who.html"
+    },
+    {
+      "category": "health",
+      "source": "Punch Newspapers",
+      "title": "TB, pneumonia survivors need follow-up care, says thoracic s",
+      "description": "The Nigerian Thoracic Society wants mandatory follow-up reviews for TB and severe pneumonia patients, citing risks of lasting lung damage and delayed diagn",
+      "url": "https://punchng.com/tb-pneumonia-survivors-need-follow-up-care-says-thoracic-society/"
+    },
+    {
+      "category": "health",
+      "source": "Yahoo Finance Singapore",
+      "title": "Novo’s Wegovy® shows substantial weight loss before, during and after menopause, according to new analyses published in The Lancet",
+      "description": "Novo’s Wegovy® shows substantial weight loss before, during and after menopause, according to new analyses published in The Lancet Data highlights Exploratory post-hoc analyses on women taking Wegovy® (semaglutide 2.4 mg or 7.2 mg) published in The Lancet Obstetrics, Gynaecology, & Women’s Health, showed substantial weight loss in all three (pre-, peri- and post-) menopause groups.Wegovy® 2.4 mg (pooled STEP trials): average weight loss ranged from 16.5% to 17.8% after 68 weeks.¹ Wegovy® 7.2 mg",
+      "url": "https://sg.finance.yahoo.com/news/novo-wegovy-shows-substantial-weight-070000659.html"
+    },
+    {
+      "category": "sports",
+      "source": "BBC",
+      "title": "Lionel Messi to consider football future on 'year by year' basis",
+      "description": "Lionel Messi says he will make a decision on his retirement on a \"year by year\" basis as he seeks to rediscover his love of the game following \"six very difficult months\".",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c6rrgpldlqk9o"
+    },
+    {
+      "category": "sports",
+      "source": "Rugby365",
+      "title": "State of the Champions Cup: Where the SA teams stand",
+      "description": "SPOTLIGHT: The Investec Champions Cup returns for Round Two this weekend, with the South African teams eager to make a statement as the competition gathers momentum.",
+      "url": "https://rugby365.com/tournaments/european-cup/state-of-the-champions-cup-where-the-sa-teams-stand/"
+    },
+    {
+      "category": "entertainment",
+      "source": "ASHARQ AL-AWSAT English",
+      "title": "Saudi Box Office Tops SAR1 Billion for First Time Since Cinemas Reopened",
+      "description": "Saudi Arabia’s box office revenues surpassed SAR1 billion in 2026 for the first time since cinemas reopened in the Kingdom in 2018, the Film Commission announced. The milestone was reached around three weeks before the end of the year, following a strong box office performance that saw more than 500 local, Arab, and international films screened across Saudi Arabia. The figures reflect the increasingly diverse tastes of moviegoers and sustained cinema attendance across the country’s regions.",
+      "url": "https://english.aawsat.com/culture/5350327-saudi-box-office-tops-sar1-billion-first-time-cinemas-reopened"
+    },
+    {
+      "category": "entertainment",
+      "source": "The Star",
+      "title": "BTS kicks off South-East Asian tour in Bangkok, draws support from Blackpink’s Lisa",
+      "description": "BTS is set to perform two concerts in Kuala Lumpur on Dec 12 and 13.",
+      "url": "https://www.thestar.com.my/lifestyle/entertainment/2026/12/08/bts-kicks-off-south-east-asian-tour-in-bangkok-draws-support-from-blackpinks-lisa"
+    },
+    {
+      "category": "nation",
+      "source": "RTE.ie",
+      "title": "Paid leave for early miscarriage to be provided next year",
+      "description": "Paid leave for women who have an early miscarriage is to be provided for the first time early next year.",
+      "url": "https://www.rte.ie/news/ireland/2026/1208/1602069-ireland-cabinet/"
+    },
+    {
+      "category": "nation",
+      "source": "1News",
+      "title": "Holiday town loses bid for lower speed limit on busy main street",
+      "description": "State Highway 60 runs through the town, which gets especially busy in summer when an extra 20,000 visitors flood the town each year.",
+      "url": "https://www.1news.co.nz/2026/12/08/holiday-town-loses-bid-for-lower-speed-limit-on-busy-main-street/"
+    }
+  ]
+}

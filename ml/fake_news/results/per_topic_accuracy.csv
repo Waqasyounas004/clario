@@ -1,0 +1,10 @@
+topic,rows,accuracy
+politics/general,2957,0.9527
+politics,2708,0.6078
+health,2146,0.9348
+entertainment/celebrity,2137,0.7759
+technology,20,0.75
+sports,19,0.4211
+entertainment,18,0.6667
+education,15,0.6
+business,13,0.5385

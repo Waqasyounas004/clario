@@ -1,0 +1,17 @@
+﻿Loaded 31999 headlines  (clickbait=15999, not=16000)
+Train: 25599  Test: 6400
+  Logistic Regression  acc=0.9794  f1=0.9793  (8s)
+  Naive Bayes          acc=0.9761  f1=0.9761  (8s)
+  SVM                  acc=0.9809  f1=0.9809  (9s)
+  Random Forest        acc=0.9563  f1=0.9561  (32s)
+
+============================================================
+MODEL COMPARISON (test set):
+              model  accuracy  precision  recall     f1
+                SVM    0.9809     0.9821  0.9797 0.9809
+Logistic Regression    0.9794     0.9836  0.9750 0.9793
+        Naive Bayes    0.9761     0.9745  0.9778 0.9761
+      Random Forest    0.9563     0.9603  0.9519 0.9561
+
+BEST MODEL: SVM
+Saved to D:\FYP Calrio\ml\clickbait\models  (1.0 min)

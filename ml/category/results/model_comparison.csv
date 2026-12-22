@@ -1,0 +1,5 @@
+model,accuracy,precision_macro,recall_macro,f1_macro
+SVM,0.7925,0.7801,0.7718,0.7754
+Logistic Regression,0.7824,0.7615,0.7718,0.7658
+Naive Bayes,0.7786,0.7716,0.7458,0.7543
+Random Forest,0.7074,0.687,0.7016,0.6911

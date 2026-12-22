@@ -1,0 +1,50 @@
+﻿Loaded 104423 rows
+category
+technology       12000
+world            12000
+sports           12000
+entertainment    12000
+health           12000
+business         12000
+lifestyle        12000
+politics         12000
+science           6266
+education         2157
+
+Train: 83538  Test: 20885
+  Logistic Regression  acc=0.7824  f1_macro=0.7658  (58s)
+  Naive Bayes          acc=0.7786  f1_macro=0.7543  (15s)
+  SVM                  acc=0.7925  f1_macro=0.7754  (23s)
+  Random Forest        acc=0.7074  f1_macro=0.6911  (651s)
+
+======================================================================
+MODEL COMPARISON (test set):
+              model  accuracy  precision_macro  recall_macro  f1_macro
+                SVM    0.7925           0.7801        0.7718    0.7754
+Logistic Regression    0.7824           0.7615        0.7718    0.7658
+        Naive Bayes    0.7786           0.7716        0.7458    0.7543
+      Random Forest    0.7074           0.6870        0.7016    0.6911
+
+BEST MODEL: SVM
+
+PER-CATEGORY (best model):
+               precision  recall  f1-score  support
+politics          0.7850  0.7742    0.7795   2400.0
+world             0.8140  0.8150    0.8145   2400.0
+business          0.7531  0.7246    0.7386   2400.0
+technology        0.8362  0.8042    0.8199   2400.0
+science           0.6866  0.6313    0.6578   1253.0
+entertainment     0.7898  0.7779    0.7838   2400.0
+sports            0.8935  0.9229    0.9080   2400.0
+health            0.7534  0.8158    0.7834   2400.0
+education         0.7098  0.6343    0.6699    432.0
+lifestyle         0.7796  0.8179    0.7983   2400.0
+
+PER-SOURCE ACCURACY (best model):
+           rows  accuracy
+source                   
+AG News    4464    0.8748
+BBC         309    0.8900
+HuffPost  16112    0.7678
+
+Saved to D:\FYP Calrio\ml\category\models  (12.6 min)

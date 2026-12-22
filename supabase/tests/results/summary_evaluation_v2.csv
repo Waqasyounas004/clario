@@ -1,0 +1,58 @@
+article,category,source,level,based_on,quality,fk_grade,flesch_reading_ease,summary_words,target_words,within_target_25pct,tldr_words,numbers_total,numbers_in_source,number_faithfulness_pct,first_answer_s,cache_hit_s
+1,world,Rappler,beginner,full_article,ok,7.89,64.14,72,60-100,True,15,3,3,100.0,16.54,0.51
+1,world,Rappler,expert,full_article,ok,23.85,-4.66,200,200-300,True,27,3,3,100.0,,0.22
+1,world,Rappler,intermediate,full_article,ok,12.61,38.97,154,120-180,True,21,3,3,100.0,,0.52
+2,world,The Standard (HK),beginner,full_article,ok,4.43,82.03,63,60-100,True,11,2,2,100.0,,0.33
+2,world,The Standard (HK),expert,full_article,flagged,19.41,17.33,138,200-300,False,30,3,3,100.0,,0.21
+2,world,The Standard (HK),intermediate,full_article,ok,11.57,43.81,178,120-180,True,16,3,3,100.0,6.03,0.2
+3,business,London Evening Standard,beginner,summary,ok,7.3,67.1,41,60-100,False,12,0,0,100.0,,0.44
+3,business,London Evening Standard,expert,summary,ok,21.82,-8.8,118,200-300,False,27,0,0,100.0,12.81,0.44
+3,business,London Evening Standard,intermediate,summary,ok,11.28,49.22,59,120-180,False,19,0,0,100.0,,0.2
+4,business,Zawya,beginner,full_article,ok,6.05,73.04,48,60-100,True,12,0,0,100.0,7.84,0.29
+4,business,Zawya,expert,full_article,flagged,28.15,-40.29,112,200-300,False,29,1,1,100.0,,0.23
+4,business,Zawya,intermediate,full_article,ok,18.06,-1.26,93,120-180,True,19,1,1,100.0,,0.25
+5,business,The Motley Fool,beginner,full_article,ok,11.27,51.23,83,60-100,True,18,4,4,100.0,,0.38
+5,business,The Motley Fool,expert,full_article,ok,19.48,10.41,247,200-300,True,22,5,5,100.0,,0.26
+5,business,The Motley Fool,intermediate,full_article,ok,15.85,18.52,125,120-180,True,19,5,5,100.0,20.32,0.33
+6,technology,Tribune Online,beginner,full_article,ok,6.79,65.69,65,60-100,True,12,2,2,100.0,,0.37
+6,technology,Tribune Online,expert,full_article,ok,20.11,4.05,179,200-300,True,18,2,2,100.0,4.69,0.4
+6,technology,Tribune Online,intermediate,full_article,ok,12.92,33.57,105,120-180,True,19,2,2,100.0,,0.98
+7,technology,Notebookcheck,beginner,full_article,ok,4.41,88.39,56,60-100,True,12,0,0,100.0,9.86,0.28
+7,technology,Notebookcheck,expert,full_article,ok,12.86,37.09,192,200-300,True,20,13,13,100.0,,0.21
+7,technology,Notebookcheck,intermediate,full_article,ok,10.66,51.02,109,120-180,True,20,6,6,100.0,,0.23
+8,technology,GLITCHED,beginner,full_article,ok,4.68,85.55,81,60-100,True,14,5,5,100.0,,0.45
+8,technology,GLITCHED,expert,full_article,ok,21.09,9.44,221,200-300,True,23,9,9,100.0,,0.24
+8,technology,GLITCHED,intermediate,full_article,ok,13.8,45.98,168,120-180,True,23,7,7,100.0,7.39,0.25
+9,science,Aerospace Testing International,beginner,full_article,ok,7.43,69.25,77,60-100,True,14,4,4,100.0,,0.44
+9,science,Aerospace Testing International,expert,full_article,ok,21.54,-1.87,226,200-300,True,24,12,12,100.0,16.93,0.19
+9,science,Aerospace Testing International,intermediate,full_article,ok,10.98,43.09,135,120-180,True,20,4,4,100.0,,0.23
+10,science,newsport daily,beginner,full_article,ok,7.07,68.62,68,60-100,True,13,1,1,100.0,4.12,0.8
+10,science,newsport daily,expert,full_article,ok,20.06,7.21,283,200-300,True,29,2,2,100.0,,0.59
+10,science,newsport daily,intermediate,full_article,ok,12.07,45.03,123,120-180,True,19,2,2,100.0,7.2,
+11,science,Arise News,beginner,full_article,ok,7.7,65.39,86,60-100,True,12,4,4,100.0,,0.51
+11,science,Arise News,expert,full_article,ok,19.57,5.85,287,200-300,True,23,11,11,100.0,,0.27
+11,science,Arise News,intermediate,full_article,ok,12.83,37.15,134,120-180,True,21,5,5,100.0,2.96,0.24
+12,health,Graphic Online,beginner,full_article,ok,5.09,75.49,57,60-100,True,8,5,5,100.0,,0.53
+12,health,Graphic Online,expert,full_article,ok,24.09,-11.47,223,200-300,True,26,8,8,100.0,7.87,0.26
+12,health,Graphic Online,intermediate,full_article,ok,11.74,40.08,164,120-180,True,14,5,5,100.0,,0.26
+13,health,Punch Newspapers,beginner,full_article,ok,10.09,51.94,82,60-100,True,17,3,3,100.0,2.72,0.29
+13,health,Punch Newspapers,expert,full_article,ok,21.3,-5.97,203,200-300,True,25,4,4,100.0,,0.18
+13,health,Punch Newspapers,intermediate,full_article,ok,15.59,20.01,103,120-180,True,19,4,4,100.0,,0.19
+14,health,Yahoo Finance Singapore,beginner,full_article,ok,6.95,68.37,52,60-100,True,10,2,2,100.0,,0.28
+14,health,Yahoo Finance Singapore,expert,full_article,ok,12.16,29.6,195,200-300,True,20,11,11,100.0,,0.3
+14,health,Yahoo Finance Singapore,intermediate,full_article,ok,8.68,51.82,149,120-180,True,21,12,12,100.0,2.76,0.18
+15,sports,BBC,beginner,full_article,ok,6.07,76.84,71,60-100,True,14,1,1,100.0,,0.41
+15,sports,BBC,expert,full_article,ok,19.91,15.18,247,200-300,True,27,1,1,100.0,8.01,0.2
+15,sports,BBC,intermediate,full_article,ok,11.43,50.73,169,120-180,True,20,4,4,100.0,,0.22
+16,sports,Rugby365,beginner,full_article,ok,7.77,66.54,61,60-100,True,15,0,0,100.0,20.12,0.28
+16,sports,Rugby365,expert,full_article,ok,20.45,22.35,249,200-300,True,27,13,13,100.0,,0.28
+16,sports,Rugby365,intermediate,full_article,ok,11.68,46.75,179,120-180,True,20,5,5,100.0,,0.23
+17,entertainment,ASHARQ AL-AWSAT English,beginner,full_article,ok,9.64,56.21,85,60-100,True,14,0,0,100.0,,0.3
+17,entertainment,ASHARQ AL-AWSAT English,expert,full_article,ok,22.56,0.72,227,200-300,True,22,2,2,100.0,,0.22
+17,entertainment,ASHARQ AL-AWSAT English,intermediate,full_article,ok,13.98,34.26,155,120-180,True,20,1,1,100.0,15.08,0.21
+18,entertainment,The Star,beginner,full_article,ok,5.81,75.98,76,60-100,True,14,5,5,100.0,,0.7
+18,entertainment,The Star,expert,full_article,ok,20.33,8.8,167,200-300,True,27,15,15,100.0,11.47,0.44
+18,entertainment,The Star,intermediate,full_article,ok,11.71,44.28,149,120-180,True,16,5,5,100.0,,0.22
+20,nation,1News,beginner,full_article,ok,7.3,76.13,75,60-100,True,12,2,2,100.0,,0.36
+20,nation,1News,expert,full_article,ok,23.98,-15.56,241,200-300,True,24,5,5,100.0,,0.24
+20,nation,1News,intermediate,full_article,ok,11.98,46.0,124,120-180,True,19,3,3,100.0,16.41,0.21

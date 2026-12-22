@@ -1,0 +1,96 @@
+﻿Loaded 50161 rows
+Preprocessing text ...
+Train: 40128  Test: 10033
+Training Word2Vec ...
+Vocabulary size: 49794
+Building features ...
+Feature sizes: hybrid=100100, tfidf=100000, hybrid_word=50100
+    Logistic Regression C=1: 0.8129 (68s)
+    Logistic Regression C=4: 0.8106 (76s)
+    Logistic Regression C=10: 0.8071 (134s)
+  tuning Logistic Regression: C=1: 0.8129, C=4: 0.8106, C=10: 0.8071  -> C=1
+    SVM C=0.05: 0.8099 (201s)
+python : C:\Users\Hp\AppData\Local\Programs\Python\Python312\Lib\site-packages\sklearn\svm\_base.py:1295: 
+ConvergenceWarning: Liblinear failed to converge, increase the number of iterations.
+At line:1 char:360
++ ... OG_LEVEL='2'; $env:PYTHONUNBUFFERED='1'; python train.py 2>&1 | Out-F ...
++                                              ~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (C:\Users\Hp\App... of iterations.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  warnings.warn(
+    SVM C=0.1: 0.8136 (346s)
+  tuning SVM: C=0.05: 0.8099, C=0.1: 0.8136  -> C=0.1
+  Logistic Regression  acc=0.8087  f1=0.7934  (61s)
+  Naive Bayes          acc=0.7672  f1=0.7607  (2s)
+C:\Users\Hp\AppData\Local\Programs\Python\Python312\Lib\site-packages\sklearn\svm\_base.py:1295: ConvergenceWarning: 
+Liblinear failed to converge, increase the number of iterations.
+  warnings.warn(
+  SVM                  acc=0.8101  f1=0.7953  (40446s)
+  Random Forest        acc=0.7748  f1=0.7457  (184s)
+Training LSTM ...
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1796334023.075902   24460 port.cc:153] oneDNN custom operations are on. You may see slightly different 
+numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the 
+environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1796334050.989181   24460 port.cc:153] oneDNN custom operations are on. You may see slightly different 
+numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the 
+environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+Epoch 1/10
+E0000 00:00:1796334066.815172   24460 util.cc:131] oneDNN supports DT_BOOL only on platforms with AVX-512. Falling 
+back to the default Eigen-based implementation if present.
+283/283 - 625s - 2s/step - accuracy: 0.6988 - loss: 0.5517 - val_accuracy: 0.7747 - val_loss: 0.4574
+Epoch 2/10
+283/283 - 365s - 1s/step - accuracy: 0.7654 - loss: 0.4549 - val_accuracy: 0.7919 - val_loss: 0.4270
+Epoch 3/10
+283/283 - 313s - 1s/step - accuracy: 0.7934 - loss: 0.4105 - val_accuracy: 0.7992 - val_loss: 0.4087
+Epoch 4/10
+283/283 - 359s - 1s/step - accuracy: 0.8154 - loss: 0.3719 - val_accuracy: 0.7982 - val_loss: 0.4032
+Epoch 5/10
+283/283 - 382s - 1s/step - accuracy: 0.8323 - loss: 0.3375 - val_accuracy: 0.7969 - val_loss: 0.4118
+Epoch 6/10
+283/283 - 380s - 1s/step - accuracy: 0.8508 - loss: 0.3072 - val_accuracy: 0.8029 - val_loss: 0.4273
+  LSTM                 acc=0.7964  f1=0.7738  (2482s)
+  Ensemble             acc=0.8151  f1=0.7994
+
+======================================================================
+ROWS PER TOPIC (full dataset):
+topic
+politics/general           14625
+politics                   13873
+health                     10697
+entertainment/celebrity    10566
+sports                        80
+technology                    80
+education                     80
+entertainment                 80
+business                      80
+
+MODEL COMPARISON (test set):
+              model  accuracy  precision  recall     f1
+           Ensemble    0.8151     0.8204  0.7794 0.7994
+                SVM    0.8101     0.8107  0.7804 0.7953
+Logistic Regression    0.8087     0.8104  0.7771 0.7934
+               LSTM    0.7964     0.8143  0.7372 0.7738
+        Naive Bayes    0.7672     0.7396  0.7830 0.7607
+      Random Forest    0.7748     0.7996  0.6986 0.7457
+
+BEST MODEL: Ensemble
+
+PER-TOPIC ACCURACY (best model):
+                  topic  rows  accuracy
+       politics/general  2957    0.9527
+               politics  2708    0.6078
+                 health  2146    0.9348
+entertainment/celebrity  2137    0.7759
+             technology    20    0.7500
+                 sports    19    0.4211
+          entertainment    18    0.6667
+              education    15    0.6000
+               business    13    0.5385
+
+Short texts (<30 words): 5845 test rows, accuracy = 0.7405
+Target >= 80% accuracy: MET
+
+Saved models to D:\FYP Calrio\ml\models and results to D:\FYP Calrio\ml\results  (736.7 min)

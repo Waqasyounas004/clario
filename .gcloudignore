@@ -1,0 +1,30 @@
+# What `gcloud run deploy --source .` uploads to Cloud Build (same whitelist idea as .dockerignore,
+# so datasets, the Flutter app and .env files are never uploaded). gcloud syntax = .gitignore syntax.
+/*
+!/Dockerfile
+!/.dockerignore
+!/backend/
+!/ml/
+!/supabase/
+
+/backend/*
+!/backend/app/
+!/backend/requirements-prod.lock.txt
+!/backend/requirements-lstm.txt
+/supabase/*
+!/supabase/functions/
+/supabase/functions/*
+!/supabase/functions/_shared/
+/supabase/functions/_shared/*
+!/supabase/functions/_shared/explain_prompts.json
+
+.env
+.env.*
+__pycache__/
+*.pyc
+tests/
+results/
+datasets/
+/ml/*/train.py
+/ml/*/load_data.py
+/ml/*/evaluate.py

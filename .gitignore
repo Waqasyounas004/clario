@@ -1,0 +1,44 @@
+# ---------- Secrets (never commit) ----------
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.jks
+*.keystore
+key.properties
+google-services.json
+GoogleService-Info.plist
+**/service-account*.json
+.claude/settings.local.json
+
+# Local secrets for Supabase functions
+supabase/.env
+supabase/functions/.env
+supabase/.temp/
+
+# ---------- Dependencies / build output ----------
+node_modules/
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+frontend/build/
+.dart_tool/
+
+# ---------- Large data and trained models (too big for GitHub) ----------
+datasets/
+ml/**/models/
+*.pkl
+*.keras
+*.h5
+*.model
+
+# ---------- Report files and local tools ----------
+report_assets/
+.vscode/
+*.log
+
+# Generated model tables (rebuild with ml/edge_export/export_tables.py)
+ml/edge_export/out/

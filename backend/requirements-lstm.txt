@@ -1,0 +1,4 @@
+# Only for the full fake news ensemble (SVM + LR + LSTM). Not installed when the image is built with
+# --build-arg WITH_LSTM=false (light ensemble, FAKE_NEWS_LSTM=false): about 1 GB smaller and far less RAM.
+tensorflow-cpu==2.22.0
+keras==3.15.1

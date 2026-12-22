@@ -1,0 +1,16 @@
+# Production dependencies of the FastAPI backend, pinned to the versions the models were trained / tested with.
+# The Docker image installs the fully pinned lock file built from this list: requirements-prod.lock.txt
+# (regenerate: build the image, then `docker run --rm --entrypoint pip clario-api freeze`).
+# Local development keeps using requirements.txt + ../ml/requirements.txt.
+fastapi==0.165.1
+uvicorn[standard]==0.55.0
+httpx==0.29.0
+python-dotenv==1.2.4
+trafilatura==2.4.0
+pyjwt[crypto]==2.15.1
+numpy==2.5.5
+scipy==1.18.1
+scikit-learn==1.9.1   # must match the version that pickled the models
+joblib==1.6.0
+gensim==4.4.0
+nltk==3.10.4

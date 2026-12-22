@@ -1,0 +1,24 @@
+# Whitelist: only what the FastAPI image needs. Everything else (frontend/, datasets/, node_modules/,
+# supabase/ except one prompt file, .env files, tests, training results) never enters the build context.
+*
+
+!Dockerfile
+!backend/app/
+!backend/requirements-prod.lock.txt
+!backend/requirements-lstm.txt
+!ml/fake_news/
+!ml/clickbait/
+!ml/category/
+!supabase/functions/_shared/explain_prompts.json
+
+# Inside the whitelisted folders, still excluded:
+**/.env
+**/.env.*
+**/__pycache__/
+**/*.pyc
+**/tests/
+**/results/
+**/datasets/
+ml/*/train.py
+ml/*/load_data.py
+ml/*/evaluate.py

@@ -1,0 +1,1986 @@
+{
+ "0:beginner": {
+  "response": {
+   "level": "beginner",
+   "tldr": "World court member states passed a plan to stop US sanctions.",
+   "summary": "The International Criminal Court approved a new resolution to talk with the United States. This meeting happened in The Hague, Netherlands, on Monday, December 7. The United States plans to start sanctions on April 7. These rules could stop the court from judging war crimes. The court will make a special group to help stop these actions.",
+   "based_on": "full_article",
+   "hard_words": [
+    {
+     "word": "sanctions",
+     "meaning": "rules to punish a group or country"
+    },
+    {
+     "word": "tribunal",
+     "meaning": "a court of justice"
+    },
+    {
+     "word": "jurisdiction",
+     "meaning": "the official power to make legal decisions"
+    }
+   ],
+   "key_points": [
+    "Court members approved a resolution on Monday, December 7.",
+    "The United States announced sanctions against the court in October.",
+    "The new group will try to lift the sanctions."
+   ],
+   "why_it_matters": "When big courts face trouble, it can slow down justice for victims of war crimes. This affects how laws keep people safe around the world.",
+   "cached": true,
+   "prompt_version": 3,
+   "quality": "ok"
+  },
+  "first_answer_s": null,
+  "cache_hit_s": 0.4671456813812256
+ },
+ "0:intermediate": {
+  "response": {
+   "level": "intermediate",
+   "tldr": "International Criminal Court member states adopted a resolution to engage the United States and mitigate impending sanctions.",
+   "summary": "The International Criminal Court approved a resolution on Monday, December 7, in The Hague, Netherlands. The member states agreed to set up diplomatic contacts with the United States to delay or mitigate upcoming sanctions. The US announced these sanctions in October because of a dispute regarding court jurisdiction over non-member nationals. These sanctions are scheduled to take effect on April 7 and could seriously damage the work of the tribunal.\n\nThe tribunal prosecutes war crimes, crimes against humanity, and genocide. The ICC will create a contact group of up to 11 member states to engage non-member states. This group will focus on lifting the measures that threaten the daily functioning of the court. The annual meeting of the Assembly of States Parties adopted this document after a full week of negotiations.",
+   "based_on": "full_article",
+   "hard_words": [
+    {
+     "word": "jurisdiction",
+     "meaning": "The official power to make legal decisions and judgments."
+    },
+    {
+     "word": "tribunal",
+     "meaning": "A court of justice."
+    },
+    {
+     "word": "mitigate",
+     "meaning": "To make less severe, serious, or painful."
+    }
+   ],
+   "key_points": [
+    "The International Criminal Court member states unanimously approved a resolution on Monday, December 7.",
+    "The United States announced sanctions against the court due to a dispute over jurisdiction.",
+    "The new resolution creates a contact group of up to 11 member states.",
+    "The contact group will focus on lifting measures that threaten the court."
+   ],
+   "why_it_matters": "These sanctions threaten the daily operations of the International Criminal Court and its ability to prosecute serious international crimes. The newly formed contact group represents a direct diplomatic effort to protect the court from outside political pressure.",
+   "cached": true,
+   "prompt_version": 3,
+   "quality": "ok"
+  },
+  "first_answer_s": null,
+  "cache_hit_s": 0.2358710765838623
+ },
+ "0:expert": {
+  "response": {
+   "level": "expert",
+   "tldr": "International Criminal Court member states unanimously approved a resolution to establish diplomatic contacts with the United States to mitigate impending sanctions.",
+   "summary": "The International Criminal Court member states unanimously approved a resolution on Monday, December 7, setting out terms for diplomatic contacts with the United States as the ICC tries to mitigate or delay US sanctions against it. The US announced sanctions against the Hague-based court in October in a dispute over whether it has jurisdiction over nationals of non-member states, including US troops. The sanctions, due to take effect on April 7, could cripple the work of the tribunal tasked with prosecuting war crimes, crimes against humanity and genocide.\n\nUnder the document adopted on Monday, the ICC said it would create a contact group of up to 11 member states including host country the Netherlands to engage non-member states with immediate priority given to engagement on lifting measures which are threatening the functioning of the court. The resolution was approved at the annual meeting of the Assembly of States Parties after a week of negotiations, said Finnish diplomat Paivi Kaukoranta, who presided over the meeting. The meeting did not adopt US demands to limit the court\u2019s power to investigate political or military leaders suspected of war crimes.\n\nPresident Donald Trump, Chinese President Xi Jinping and Russian President Vladimir Putin called last month for its jurisdiction to be watered down to exclude sitting heads of state. The contact group, which cannot make decisions on behalf of all ICC members, will report back monthly to the ICC. The document reinforces the court\u2019s founding Rome Statute, which enables the prosecution of sitting heads of state, and the need for independent judges and prosecutors.",
+   "based_on": "full_article",
+   "hard_words": [
+    {
+     "word": "jurisdiction",
+     "meaning": "the official power to make legal decisions and judgments."
+    },
+    {
+     "word": "Rome Statute",
+     "meaning": "the treaty that established the International Criminal Court."
+    },
+    {
+     "word": "tribunal",
+     "meaning": "a court of justice."
+    }
+   ],
+   "key_points": [
+    "The 125 member states of the ICC unanimously approved a resolution to establish diplomatic contacts with the United States.",
+    "The United States announced sanctions against the ICC in October due to a dispute over jurisdiction regarding non-member nationals and US troops.",
+    "The sanctions are scheduled to take effect on April 7 and threaten the operational capacity of the tribunal.",
+    "A contact group of up to 11 member states, including the Netherlands, will engage non-member states to prioritize the lifting of these threatening measures.",
+    "The Assembly of States Parties meeting rejected US demands to limit the court's power to investigate political or military leaders.",
+    "Leaders including Donald Trump, Xi Jinping, and Vladimir Putin previously called for the court's jurisdiction to be watered down."
+   ],
+   "why_it_matters": "The conflict between the International Criminal Court and non-member states like the United States highlights tensions regarding international legal authority, state sovereignty, and the enforcement of global accountability for war crimes and crimes against humanity.",
+   "cached": true,
+   "prompt_version": 3,
+   "quality": "ok"
+  },
+  "first_answer_s": null,
+  "cache_hit_s": 0.21378540992736816
+ },
+ "1:beginner": {
+  "response": {
+   "level": "beginner",
+   "tldr": "A young woman died after falling onto train tracks in Tokyo.",
+   "summary": "A young woman in her 20s died on Tuesday at JR Bakurocho Station in Tokyo. She fell onto the train tracks and a train hit her. This sad event happened early in the day. It is the second death on the tracks at this station in less than two weeks. Details are limited because only a preview of the article was available.",
+   "based_on": "summary",
+   "hard_words": [
+    {
+     "word": "fatal",
+     "meaning": "causing death"
+    },
+    {
+     "word": "incident",
+     "meaning": "an event or happening"
+    },
+    {
+     "word": "struck",
+     "meaning": "hit by something"
+    }
+   ],
+   "key_points": [
+    "A young woman died at a Tokyo train station.",
+    "She fell onto the tracks and was hit.",
+    "This is the second death there in two weeks."
+   ],
+   "why_it_matters": "Train station safety affects many people who travel every day.",
+   "cached": true,
+   "prompt_version": 3,
+   "quality": "ok"
+  },
+  "first_answer_s": null,
+  "cache_hit_s": 0.21889090538024902
+ },
+ "1:intermediate": {
+  "response": {
+   "level": "intermediate",
+   "tldr": "A young woman died after falling onto the train tracks at a Tokyo station early Tuesday morning.",
+   "summary": "A young woman in her 20s died after falling onto the tracks at JR Bakurocho Station in Tokyo. She was struck by an incoming train early on Tuesday. This tragic event marks the second fatal track incident at the station in less than two weeks.\n\nDetails are limited because only a preview of the article was available.",
+   "based_on": "summary",
+   "hard_words": [
+    {
+     "word": "incoming",
+     "meaning": "arriving or approaching"
+    },
+    {
+     "word": "fatal",
+     "meaning": "causing death"
+    }
+   ],
+   "key_points": [
+    "A woman in her 20s died at JR Bakurocho Station in Tokyo.",
+    "She fell onto the tracks and was struck by an incoming train.",
+    "The incident happened early Tuesday morning.",
+    "This is the second fatal incident at the station in less than two weeks."
+   ],
+   "why_it_matters": "This event highlights serious safety concerns at the Tokyo train station after multiple deaths. Such incidents prompt discussions about adding platform barriers to protect passengers.",
+   "cached": true,
+   "prompt_version": 3,
+   "quality": "ok"
+  },
+  "first_answer_s": null,
+  "cache_hit_s": 0.21017169952392578
+ },
+ "1:expert": {
+  "response": {
+   "level": "expert",
+   "tldr": "A woman in her 20s died after falling onto the tracks and being struck by an incoming train at JR Bakurocho Station in Tokyo early Tuesday.",
+   "summary": "A fatal incident occurred early Tuesday at JR Bakurocho Station in Tokyo when a woman in her 20s fell onto the railway tracks and was subsequently struck by an incoming train. This event marks the second fatal track incident to take place at the same station in less than two weeks, raising concerns regarding transit safety. Authorities and transit operators have not yet disclosed comprehensive operational disruptions or specific preventative measures following the sequence of events. Details are limited because only a preview of the article was available.",
+   "based_on": "summary",
+   "hard_words": [
+    {
+     "word": "incoming",
+     "meaning": "Arriving or approaching a specific location, such as a train nearing a station."
+    },
+    {
+     "word": "fatal",
+     "meaning": "Resulting in death."
+    }
+   ],
+   "key_points": [
+    "A female victim in her twenties died following a fall onto the tracks at JR Bakurocho Station.",
+    "An incoming train struck the individual after the fall occurred early Tuesday morning.",
+    "The location of the incident was specified as JR Bakurocho Station situated in Tokyo.",
+    "This occurrence represents the second fatal track incident at the station within a timeframe of less than two weeks.",
+    "Comprehensive details regarding the sequence of events remain sparse due to the limited available preliminary data."
+   ],
+   "why_it_matters": "The occurrence of two fatal track incidents within a short timeframe at the same station highlights potential safety challenges within urban transit infrastructure.",
+   "cached": true,
+   "prompt_version": 3,
+   "quality": "ok"
+  },
+  "first_answer_s": null,
+  "cache_hit_s": 0.21836090087890625
+ },
+ "2:beginner": {
+  "response": {
+   "level": "beginner",
+   "tldr": "Bosses ask the RMT union to stop London Underground train strikes during Christmas.",
+   "summary": "Business leaders are asking the RMT union to cancel upcoming train strikes on the London Underground during the Christmas holiday. They say these walkouts will cause a double whammy and hurt local shops and the hospitality sector in the capital city. Both sides are getting ready for crunch ACAS talks to try and stop the problems. Details are limited because only a preview of the article was available.",
+   "based_on": "summary",
+   "hard_words": [
+    {
+     "word": "RMT",
+     "meaning": "A union, which is a group of workers who fight for better pay."
+    },
+    {
+     "word": "hospitality",
+     "meaning": "Businesses like hotels and restaurants that serve people."
+    },
+    {
+     "word": "ACAS",
+     "meaning": "An organization that helps solve fights between workers and bosses."
+    }
+   ],
+   "key_points": [
+    "Bosses urge the RMT to call off strikes.",
+    "Walkouts could hurt shops and hospitality during Christmas.",
+    "Crunch ACAS talks are coming up soon."
+   ],
+   "why_it_matters": "Train strikes can make it very hard for normal people to travel and buy gifts during the busy Christmas season.",
+   "cached": true,
+   "prompt_version": 3,
+   "quality": "ok"
+  },
+  "first_answer_s": null,
+  "cache_hit_s": 0.18773508071899414
+ },
+ "2:intermediate": {
+  "response": {
+   "level": "intermediate",
+   "tldr": "Business leaders urge the RMT to cancel London Underground Christmas strikes to protect shops and hospitality.",
+   "summary": "Business chiefs are warning that walkouts on the London Underground during the Christmas period will harm local shops and the hospitality sector. They are calling these planned disruptions a double whammy for the capital city.\n\nBosses are urging the RMT union to cancel these transport strikes ahead of crunch talks mediated by ACAS. Details are limited because only a preview of the article was available.",
+   "based_on": "summary",
+   "hard_words": [
+    {
+     "word": "walkouts",
+     "meaning": "Strikes where workers leave their jobs to protest."
+    },
+    {
+     "word": "hospitality",
+     "meaning": "The business of providing food, drink, and accommodation to guests."
+    },
+    {
+     "word": "crunch",
+     "meaning": "A crucial or decisive moment."
+    }
+   ],
+   "key_points": [
+    "Business leaders urge the RMT to call off Christmas Tube strikes.",
+    "Bosses warn the walkouts will harm the capital city shops and hospitality sector.",
+    "The strikes are planned to take place on the London Underground during the Christmas period.",
+    "Crunch talks are scheduled with ACAS regarding the planned action."
+   ],
+   "why_it_matters": "Transport strikes during the holiday season can severely disrupt local businesses and customer access. The outcome of these talks will directly affect the capital city economy and public travel plans.",
+   "cached": true,
+   "prompt_version": 3,
+   "quality": "ok"
+  },
+  "first_answer_s": null,
+  "cache_hit_s": 0.19361400604248047
+ },
+ "2:expert": {
+  "response": {
+   "level": "expert",
+   "tldr": "Business leaders are urging the RMT to cancel planned London Underground strikes during the Christmas period to protect the capital's economy.",
+   "summary": "Business chiefs have formally urged the RMT union to call off upcoming London Underground strikes scheduled for the Christmas period, characterizing the prospective walkouts as a severe double whammy for local commerce. The proposed industrial action threatens to inflict substantial economic harm upon the capital's retail shops and hospitality sector during a critical trading window that typically generates vital revenue for urban enterprises. Anticipated crunch talks facilitated by ACAS represent a pivotal opportunity for stakeholders to negotiate a resolution and avert the disruption before the holiday season commences. Details are limited because only a preview of the article was available.",
+   "based_on": "summary",
+   "hard_words": [
+    {
+     "word": "ACAS",
+     "meaning": "An independent public body in the United Kingdom that provides free and impartial information and advice on workplace relations and disputes."
+    },
+    {
+     "word": "RMT",
+     "meaning": "The National Union of Rail, Maritime and Transport Workers representing transport employees in the United Kingdom."
+    }
+   ],
+   "key_points": [
+    "Business leaders have publicly warned the RMT against proceeding with London Underground strikes during the Christmas period.",
+    "The proposed walkouts threaten to inflict significant economic damage on the capital city's retail and hospitality sectors.",
+    "Stakeholders are preparing for crunch talks mediated by ACAS in an effort to resolve the underlying labor dispute.",
+    "The industrial action is framed by business chiefs as a double whammy for local enterprises relying on holiday trade.",
+    "The available report provides limited information regarding specific dates, demands, or institutional responses."
+   ],
+   "why_it_matters": "The threatened transport strikes directly endanger the economic viability of London's retail and hospitality industries during their most lucrative seasonal period.",
+   "cached": true,
+   "prompt_version": 3,
+   "quality": "ok"
+  },
+  "first_answer_s": null,
+  "cache_hit_s": 0.19345521926879883
+ },
+ "3:beginner": {
+  "response": {
+   "level": "beginner",
+   "tldr": "Khazna Data Centers finished big building steps for two AI sites in the UAE.",
+   "summary": "Khazna Data Centers reached big goals on Tuesday for two new AI data centre projects in the UAE. The company is part of G42 and builds special places for AI computers. They finished 200MW of a UAE-US AI campus. This work helps grow the tech power in the region.",
+   "based_on": "full_article",
+   "hard_words": [
+    {
+     "word": "infrastructure",
+     "meaning": "the basic parts needed for a system to work"
+    },
+    {
+     "word": "milestones",
+     "meaning": "important steps or goals in a project"
+    },
+    {
+     "word": "campus",
+     "meaning": "a group of buildings used for a specific purpose"
+    }
+   ],
+   "key_points": [
+    "Khazna reached big goals on Tuesday.",
+    "The work happened in the UAE.",
+    "A 200MW campus was completed."
+   ],
+   "why_it_matters": "New data centres help run fast computers and smart tech that people use every day.",
+   "cached": true,
+   "prompt_version": 3,
+   "quality": "ok"
+  },
+  "first_answer_s": null,
+  "cache_hit_s": 0.2070610523223877
+ },
+ "3:intermediate": {
+  "response": {
+   "level": "intermediate",
+   "tldr": "Khazna Data Centers completed major construction milestones at two artificial intelligence data centre developments in the United Arab Emirates.",
+   "summary": "Khazna Data Centers announced major construction milestones on Tuesday regarding two artificial intelligence data centre developments located within the United Arab Emirates. The company finished building 200MW of a UAE-US artificial intelligence campus as part of its ongoing projects. This firm operates as a subsidiary of G42 and specializes in critical infrastructure designed specifically for artificial intelligence technology.\n\nThe recent announcement highlights the rapid progress being made on large technology infrastructure projects across the region. These developments aim to support the growing demands of modern computing and advanced intelligence systems. The company continues to expand its operational capabilities through these strategic construction achievements in the local market.",
+   "based_on": "full_article",
+   "hard_words": [
+    {
+     "word": "infrastructure",
+     "meaning": "The basic physical systems and structures needed for an operation or a business."
+    },
+    {
+     "word": "milestones",
+     "meaning": "Significant stages or events in the development of something."
+    },
+    {
+     "word": "specialising",
+     "meaning": "Concentrating on a particular activity or subject."
+    }
+   ],
+   "key_points": [
+    "Khazna Data Centers completed major construction milestones at two artificial intelligence data centre developments.",
+    "The company announced these achievements on Tuesday.",
+    "The completed projects include 200MW of a UAE-US artificial intelligence campus.",
+    "Khazna is a G42 company that specialises in critical artificial intelligence infrastructure."
+   ],
+   "why_it_matters": "These infrastructure developments support the growing needs of advanced artificial intelligence technology in the region. The completion of these projects marks a step forward for technology expansion in the area.",
+   "cached": true,
+   "prompt_version": 3,
+   "quality": "ok"
+  },
+  "first_answer_s": null,
+  "cache_hit_s": 0.21010661125183105
+ },
+ "3:expert": {
+  "response": {
+   "level": "expert",
+   "tldr": "Khazna Data Centers achieved major construction milestones on two artificial intelligence data centre developments in the United Arab Emirates.",
+   "summary": "Khazna Data Centers announced on Tuesday that it has completed major construction milestones at two artificial intelligence data centre developments situated in the UAE. As a G42 company specializing in critical artificial intelligence infrastructure, Khazna reached these milestones alongside the completion of 200MW of UAE-US artificial intelligence campus infrastructure.\n\nThe ZAWYA Projects report details the construction achievements while noting that the article serves strictly for informational purposes. The provided content explicitly disclaims the inclusion of tax, legal, or investment advice regarding security, portfolio value, or profitability.\n\nWhile the completion of the 200MW campus is documented, the report leaves broader financial metrics, precise project timelines, and future expansion specifics unconfirmed.",
+   "based_on": "full_article",
+   "hard_words": [
+    {
+     "word": "infrastructure",
+     "meaning": "The fundamental physical and organizational facilities and systems needed for the operation of a society or enterprise."
+    },
+    {
+     "word": "campus",
+     "meaning": "The physical site housing a collection of buildings utilized for a specific operational purpose such as data processing."
+    }
+   ],
+   "key_points": [
+    "Khazna Data Centers achieved major construction milestones at two artificial intelligence data centre developments in the UAE.",
+    "The enterprise functions as a G42 company that specializes in critical artificial intelligence infrastructure.",
+    "The company successfully completed 200MW of UAE-US artificial intelligence campus infrastructure according to the Tuesday announcement.",
+    "The published text includes a formal disclaimer regarding tax, legal, and investment advice.",
+    "ZAWYA Projects published the informational report containing these infrastructure updates."
+   ],
+   "why_it_matters": "The development of critical artificial intelligence infrastructure by companies like Khazna Data Centers and G42 highlights the expanding technological capacity for UAE-US artificial intelligence initiatives, which has broader implications for international technology deployment and regional digital development.",
+   "cached": true,
+   "prompt_version": 3,
+   "quality": "flagged"
+  },
+  "first_answer_s": null,
+  "cache_hit_s": 0.2822380065917969
+ },
+ "4:beginner": {
+  "response": {
+   "level": "beginner",
+   "tldr": "Two American rare-earth companies try to break China's market control.",
+   "summary": "China controls about 90% of the rare-earth metals market. Two American companies, MP Materials and USA Rare Earth, are trying to build businesses outside of China. Their stock prices fell sharply from late 2025 highs, dropping 60% and 80%. Both firms want to supply metals to stable regions like the United States and Brazil. They receive help from the U.S. government because these metals are vital for cellphones and defense systems. Long-term investors might see growth, but these start-ups remain high risk.",
+   "based_on": "full_article",
+   "hard_words": [
+    {
+     "word": "rare-earth",
+     "meaning": "special metals used in high-tech devices"
+    },
+    {
+     "word": "geopolitical",
+     "meaning": "politics relating to world geography and countries"
+    },
+    {
+     "word": "start-ups",
+     "meaning": "new businesses just getting started"
+    }
+   ],
+   "key_points": [
+    "China controls about 90% of rare-earth metals.",
+    "Stock prices for MP Materials and USA Rare Earth fell sharply.",
+    "Both companies get support from the U.S. government."
+   ],
+   "why_it_matters": "China controls metals used in cellphones and defense systems. If supply stops, everyday electronics and global safety could face big problems.",
+   "cached": true,
+   "prompt_version": 3,
+   "quality": "ok"
+  },
+  "first_answer_s": null,
+  "cache_hit_s": 0.21994495391845703
+ },
+ "4:intermediate": {
+  "response": {
+   "level": "intermediate",
+   "tldr": "Two American rare-earth companies are trying to break China's market dominance, while their stocks face steep declines.",
+   "summary": "China controls around 90% of the rare-earth metals market, creating major risks for global industries like automotive manufacturing and defense. In response, two American companies, MP Materials and USA Rare Earth, are trying to offer alternative supplies sourced outside of China. Both businesses have seen their stock prices fall significantly since reaching highs in 2025. Wall Street enthusiasm faded as investors realized these start-ups need more time to build their market share. \n\nDespite the stock drops, both companies are making progress on their long-term business plans. MP Materials completed a qualification process with General Motors in the third quarter of 2026 and expects revenue soon. Meanwhile, USA Rare Earth started commercial shipments from assets in Brazil to a vehicle funded by the United States government. Both companies also benefit from financial assistance and support from the United States government as they attempt to challenge China's dominance.",
+   "based_on": "full_article",
+   "hard_words": [
+    {
+     "word": "rare-earth metals",
+     "meaning": "A group of seventeen chemical elements used in high-tech products, cellphones, and defense systems."
+    },
+    {
+     "word": "geopolitical",
+     "meaning": "Relating to politics influenced by geographical factors and international relations between countries."
+    },
+    {
+     "word": "inflection point",
+     "meaning": "A time of significant change in a situation or business."
+    }
+   ],
+   "key_points": [
+    "China controls about 90% of the rare-earth metals market and can use this as a geopolitical bargaining chip.",
+    "MP Materials and USA Rare Earth are two American start-ups trying to offer alternative metal supplies.",
+    "Shares of MP Materials have fallen roughly 60% from their late 2025 high, and USA Rare Earth is down 80%.",
+    "MP Materials completed qualification with General Motors in the third quarter of 2026.",
+    "USA Rare Earth started commercial shipments from its Serra Verde assets in Brazil."
+   ],
+   "why_it_matters": "China holds a massive chokehold on vital materials used in everyday electronics and global defense systems. If American start-ups can successfully break this grip, it could secure safer supply chains for the entire world economy.",
+   "cached": true,
+   "prompt_version": 3,
+   "quality": "ok"
+  },
+  "first_answer_s": null,
+  "cache_hit_s": 0.1887648105621338
+ },
+ "4:expert": {
+  "response": {
+   "level": "expert",
+   "tldr": "China's dominance over rare-earth metals has created significant market volatility for high-risk American start-ups MP Materials and USA Rare Earth as they attempt to build alternative supply chains.",
+   "summary": "China currently controls roughly 90% of the global rare-earth metals market, encompassing both mining and the processing required to create essential items like rare-earth magnets. This near-monopoly grants China profound geopolitical leverage, which prompted Europe's auto supplier association, CLEPA, to issue warnings in mid-2025 regarding potential production halts if access to these materials were restricted. Such strategic vulnerabilities affect industries ranging from commercial cellphones to national defense missile systems, creating an urgent international demand for secure alternative supply sources outside of China.\n\nCapitalizing on these geopolitical tensions, American start-ups MP Materials and USA Rare Earth have sought to establish independent processing and sourcing regions, supported by U.S. government financial assistance. After reaching all-time highs in 2025, the market valuations of both companies suffered severe contractions, with shares of MP Materials dropping roughly 60% from its late 2025 high and USA Rare Earth falling 80%. This capital drawdown reflects Wall Street adjusting its enthusiasm as investors recognize the extended timeframes required for mining start-ups to achieve scale and market share.\n\nOperational progress continues despite the market corrections, though financial metrics vary between the two enterprises. MP Materials completed its qualification process with General Motors in the third quarter of 2026, anticipates revenue generation in the fourth quarter, and was profitable on an adjusted basis through the first nine months of the year. Conversely, USA Rare Earth remains unprofitable on an adjusted basis while initiating commercial-scale shipments from its Serra Verde assets in Brazil to a U.S. government-funded special purpose vehicle named US SIIE.",
+   "based_on": "full_article",
+   "hard_words": [
+    {
+     "word": "rare-earth magnets",
+     "meaning": "Permanent magnets made from alloys of rare-earth elements that are vital for high-tech applications, electric vehicles, and defense systems."
+    },
+    {
+     "word": "special purpose vehicle",
+     "meaning": "A subsidiary or separate legal entity created by an organization to undertake a specific financial or operational project."
+    }
+   ],
+   "key_points": [
+    "China exercises systemic leverage over global manufacturing and defense by controlling approximately 90% of the rare-earth metals market from extraction to magnet production.",
+    "Major industry bodies like Europe's CLEPA have formally warned that restricted access to Chinese rare-earth supplies threatens to halt critical sectors like automotive production entirely.",
+    "U.S. government financial assistance and strategic intervention are actively bolstering domestic alternatives like MP Materials and USA Rare Earth to safeguard national defense and industrial supply chains.",
+    "Wall Street sentiment shifted from peak excitement in 2025 to steep share price drawdowns of 60% and 80% as investors realized the extended operational timelines needed for these start-ups.",
+    "MP Materials demonstrates relative operational maturity through an adjusted profit for the first nine months of the year and a finalized qualification process with General Motors.",
+    "USA Rare Earth continues to experience financial losses while pursuing business expansion through acquisitions and commencing commercial-scale shipments from Brazil to a U.S. government-backed entity."
+   ],
+   "why_it_matters": "The heavy reliance on a single nation for critical mineral inputs exposes global technology, automotive, and defense sectors to severe geopolitical vulnerabilities. Efforts by companies like MP Materials and USA Rare Earth to establish independent supply chains carry profound implications for national security, international trade stability, and the future pace of technological manufacturing.",
+   "cached": true,
+   "prompt_version": 3,
+   "quality": "ok"
+  },
+  "first_answer_s": null,
+  "cache_hit_s": 0.23675107955932617
+ },
+ "5:beginner": {
+  "response": {
+   "level": "beginner",
+   "tldr": "Reddit added new rules to keep teens safe from adult posts.",
+   "summary": "Reddit made new safety rules for teens aged 13 to 17 all over the world. The website will block adult posts and limit chat for these users. Reddit uses a special model to guess how old people are. Adults can still use the site normally. Reddit will also add parental controls early next year to help protect young users online.",
+   "based_on": "full_article",
+   "hard_words": [
+    {
+     "word": "verification",
+     "meaning": "checking to see if something is true"
+    },
+    {
+     "word": "safeguards",
+     "meaning": "rules or tools to keep people safe"
+    },
+    {
+     "word": "model",
+     "meaning": "a computer tool that helps make guesses"
+    }
+   ],
+   "key_points": [
+    "Reddit added new safety rules for teens.",
+    "Accounts for teens block adult posts.",
+    "Parental controls will arrive next year."
+   ],
+   "why_it_matters": "These changes mean teens will see less adult content on Reddit. Parents will soon get more control over what their kids view.",
+   "cached": true,
+   "prompt_version": 3,
+   "quality": "ok"
+  },
+  "first_answer_s": null,
+  "cache_hit_s": 0.21359610557556152
+ },
+ "5:intermediate": {
+  "response": {
+   "level": "intermediate",
+   "tldr": "Reddit has launched new safety measures and age verification for teenage users globally to restrict access to mature content.",
+   "summary": "Reddit has introduced new safety measures for teenage users around the world. The changes include age-based restrictions on mature content and features for users between 13 and 17 years old. Adults will mostly keep their normal experience without verifying their age.\n\nAccounts identified as belonging to teenagers will automatically receive protective settings. These settings block adult material and limit features like chat and public profiles. Reddit developed an age-prediction model to determine user age ranges without routinely asking for verification. The company also plans to introduce parental controls early next year.",
+   "based_on": "full_article",
+   "hard_words": [
+    {
+     "word": "safeguards",
+     "meaning": "Measures taken to protect someone or something."
+    },
+    {
+     "word": "model",
+     "meaning": "A computer system designed to predict or calculate specific outcomes."
+    }
+   ],
+   "key_points": [
+    "Reddit introduced global safety measures for teenage users aged 13 to 17.",
+    "Teen accounts are automatically placed in a protective state blocking mature content.",
+    "An age-prediction model estimates user ages using basic account information and activity.",
+    "Adults mistakenly classified as minors can verify their age using privacy-conscious options.",
+    "Parental controls are scheduled to launch early next year."
+   ],
+   "why_it_matters": "These changes change how teenagers experience social media by limiting access to mature content. They also highlight ongoing efforts by platforms to protect young users while balancing privacy concerns.",
+   "cached": true,
+   "prompt_version": 3,
+   "quality": "ok"
+  },
+  "first_answer_s": null,
+  "cache_hit_s": 0.19070649147033691
+ },
+ "5:expert": {
+  "response": {
+   "level": "expert",
+   "tldr": "Reddit has implemented global age verification measures and restrictive features for teenage accounts to enhance minor protection while promising parental controls next year.",
+   "summary": "Reddit has introduced comprehensive safety measures and age-based restrictions across its global platform to restrict teenage access to mature content and specific interactive features. Accounts identified as belonging to users aged 13 to 17 are automatically placed in a protective state that blocks Not Safe For Work material and limits functionalities like chat, public profiles, and followers. Safe Search is permanently enabled by default for these accounts, and home feeds in the United States and European Union will exclusively display posts from followed subreddits alongside new quiet hours for push notifications.\n\nTo enforce these policies without routine friction, the platform utilizes an age-prediction model that analyzes basic account information, associated email addresses, and historical activity including posts, comments, and subreddit subscriptions. Because this predictive model may erroneously classify adults as minors, Reddit provides privacy-conscious verification options, including direct confirmation through device app stores without sharing personal data with third-party verification providers.\n\nDespite these extensive deployments, several operational uncertainties remain regarding the exact mechanics of the age-prediction model and the specific configuration of the parental controls scheduled for early next year. The platform continues to prohibit children under the age of 13 entirely while navigating broader regulatory pressures such as the European Union placing Reddit under its strictest platform rules.",
+   "based_on": "full_article",
+   "hard_words": [
+    {
+     "word": "Safe Search",
+     "meaning": "A default setting that prevents mature content from appearing in user search results."
+    },
+    {
+     "word": "Not Safe For Work",
+     "meaning": "Material labeled as mature content that is blocked from teenage accounts."
+    }
+   ],
+   "key_points": [
+    "Reddit deployed an age-prediction model to categorize users between 13 and 17 years old without requiring routine manual verification.",
+    "Teenage accounts face automatic restrictions including blocked mature content, enforced Safe Search, and limited interactive features.",
+    "Regional feed limitations and push notification quiet hours apply to users in the United States and the European Union.",
+    "Adults misclassified as minors can verify their age through privacy-conscious options, including device app stores.",
+    "Reddit plans to roll out parental controls early next year following the establishment of these baseline age-prediction measures."
+   ],
+   "why_it_matters": "The implementation highlights increasing global regulatory and corporate pressure on social media platforms to enforce strict age verification and minor protection mechanisms while balancing user privacy concerns.",
+   "cached": true,
+   "prompt_version": 3,
+   "quality": "ok"
+  },
+  "first_answer_s": null,
+  "cache_hit_s": 0.21458816528320312
+ },
+ "6:beginner": {
+  "response": {
+   "level": "beginner",
+   "tldr": "A new safer power bank from Ugreen is now on sale in the UK.",
+   "summary": "Ugreen launched a new power bank in the UK with special safety features to stop fires. This device has built-in cables and lets you charge three items at the same time. It gives fast power to your phone and shows details on a small screen. Buyers in the UK can purchase this new gadget on Amazon.",
+   "based_on": "full_article",
+   "hard_words": [
+    {
+     "word": "power bank",
+     "meaning": "A portable battery used to charge phones and other devices."
+    },
+    {
+     "word": "retractable",
+     "meaning": "Able to be pulled back inside or made shorter."
+    },
+    {
+     "word": "lanyard",
+     "meaning": "A short strap or cord used to carry something."
+    }
+   ],
+   "key_points": [
+    "New power bank launched in the UK.",
+    "It has special safety features and built-in cables.",
+    "You can charge three devices at once."
+   ],
+   "why_it_matters": "Safer chargers help people keep their phones powered up without worrying about battery fires.",
+   "cached": true,
+   "prompt_version": 3,
+   "quality": "ok"
+  },
+  "first_answer_s": null,
+  "cache_hit_s": 0.19631481170654297
+ },
+ "6:intermediate": {
+  "response": {
+   "level": "intermediate",
+   "tldr": "Ugreen launched its new Nexode Pro 20,000mAh 45W Power Bank in the UK with upgraded safety features.",
+   "summary": "Ugreen has launched its Nexode Pro 20,000mAh 45W Power Bank in the UK market. The device includes upgraded safety features designed to reduce the risk of explosions and fires. It features two built-in USB-C cables, an additional USB-A port, and a built-in TFT display for real-time data.\n\nThis new model was previously launched in China in October and appeared in Amazon listings in the US and Germany. Ugreen states that the power bank passed five rigorous safety tests, including needle penetration and compression tests. Buyers in the UK can purchase the device for \u00a369.99 on Amazon.",
+   "based_on": "full_article",
+   "hard_words": [
+    {
+     "word": "lanyard",
+     "meaning": "a short strap or cord used for holding or carrying something"
+    },
+    {
+     "word": "retractable",
+     "meaning": "able to be drawn back or pulled inside"
+    }
+   ],
+   "key_points": [
+    "Ugreen launched the Nexode Pro 20,000mAh 45W Power Bank in the UK.",
+    "The device includes upgraded safety features to reduce the risk of explosions and fires.",
+    "It features a 70 cm retractable USB-C cable and a second 13 cm USB-C cable that doubles as a lanyard.",
+    "The power bank supports up to 45W fast charging and costs \u00a369.99 on Amazon in the UK."
+   ],
+   "why_it_matters": "The release introduces enhanced safety measures to portable chargers for consumers. It provides users with built-in cables and fast charging capabilities across different regions globally.",
+   "cached": true,
+   "prompt_version": 3,
+   "quality": "ok"
+  },
+  "first_answer_s": null,
+  "cache_hit_s": 0.1685810089111328
+ },
+ "6:expert": {
+  "response": {
+   "level": "expert",
+   "tldr": "Ugreen has launched its Nexode Pro 20,000mAh 45W Power Bank in the UK with upgraded safety features and built-in cables.",
+   "summary": "Ugreen has introduced the Ugreen Nexode Pro 20,000mAh 45W Power Bank to the UK market after previous releases in China, the US, and Germany. The device is part of a new generation of power banks engineered specifically to mitigate the risk of battery fires and explosions. To achieve this, the PB792 model has successfully passed five rigorous safety tests, which include needle penetration, compression, and hot-box tests. \n\nFrom a functional perspective, the unit features a 70 cm retractable USB-C cable and a 13 cm USB-C cable that doubles as a lanyard, alongside an additional USB-A port. The power bank supports up to 45W fast charging through the retractable cable or USB-C port, which can reportedly charge an iPhone 18 Pro Max to 70% in 30 minutes, while the USB-A port tops out at 22.5W. Users can monitor real-time power output, remaining battery capacity, and temperature via a built-in TFT display. Weighing 447.2 g, it is heavier than the standard Nexode 45W Power Bank at 380 g. \n\nConsumers in the UK can purchase the device for \u00a369.99 on Amazon, while it remains available in the US for $79.99 and in Germany for \u20ac89.99 through Amazon listings.",
+   "based_on": "full_article",
+   "hard_words": [
+    {
+     "word": "needle penetration test",
+     "meaning": "A safety evaluation where a battery is pierced with a needle to test its reaction and resistance to catastrophic internal short circuits."
+    },
+    {
+     "word": "hot-box test",
+     "meaning": "An industrial safety test where a battery is placed in an elevated temperature environment to assess its thermal stability and explosion resistance."
+    }
+   ],
+   "key_points": [
+    "Ugreen launched the Nexode Pro 20,000mAh 45W Power Bank in the UK.",
+    "The PB792 model passed five rigorous safety tests, including needle penetration, compression, and hot-box tests.",
+    "The device includes a 70 cm retractable USB-C cable, a 13 cm USB-C lanyard cable, and an additional USB-A port.",
+    "It supports 45W fast charging on USB-C and 22.5W on USB-A, featuring a built-in TFT display for telemetry.",
+    "The power bank weighs 447.2 g and is priced at \u00a369.99 in the UK, $79.99 in the US, and \u20ac89.99 in Germany."
+   ],
+   "why_it_matters": "The introduction of enhanced safety protocols and rigorous testing in consumer power banks addresses ongoing industry concerns regarding battery fires and explosions, potentially setting a new safety standard for portable power accessories.",
+   "cached": true,
+   "prompt_version": 3,
+   "quality": "ok"
+  },
+  "first_answer_s": null,
+  "cache_hit_s": 0.17651700973510742
+ },
+ "7:beginner": {
+  "response": {
+   "level": "beginner",
+   "tldr": "iStore launched FinanceMe in South Africa, letting people buy new iPhones with monthly payments and 19 percent interest.",
+   "summary": "iStore in South Africa launched a new plan called FinanceMe. It lets people buy a new iPhone by paying each month instead of paying all at once. The plan costs start at R599 per month for a 128GB iPhone 15 over 36 months. But the plan has a 19 percent interest rate, plus extra fees. If a customer misses a payment, the store can use an app to lock the phone. Buyers need to show a South African ID, bank statements, and proof of home to apply.",
+   "based_on": "full_article",
+   "hard_words": [
+    {
+     "word": "instalments",
+     "meaning": "Regular monthly payments made over a period of time."
+    },
+    {
+     "word": "interest",
+     "meaning": "Extra money paid back on top of the original cost."
+    },
+    {
+     "word": "remotely",
+     "meaning": "Done from far away using the internet or software."
+    }
+   ],
+   "key_points": [
+    "iStore launched a new iPhone payment plan in South Africa.",
+    "The yearly interest rate for the plan is 19 percent.",
+    "Missing a payment can lead to the phone being locked."
+   ],
+   "why_it_matters": "This plan lets more people buy expensive phones in smaller parts. However, high interest rates and extra fees mean buyers will pay much more money in total over time.",
+   "cached": true,
+   "prompt_version": 3,
+   "quality": "ok"
+  },
+  "first_answer_s": null,
+  "cache_hit_s": 0.16500306129455566
+ },
+ "7:intermediate": {
+  "response": {
+   "level": "intermediate",
+   "tldr": "iStore launched FinanceMe in South Africa, offering monthly payments for new iPhones with a 19 percent interest rate.",
+   "summary": "The iStore in South Africa has launched a new financing programme called FinanceMe for customers buying new iPhones. The service lets buyers pay in monthly instalments instead of paying the full price upfront. The offer starts at R599 per month for a 128GB iPhone 15 over 36 months. Customers can choose repayment terms of 12, 24 or 36 months, make a deposit, or trade in an old phone.\n\nThe programme carries an annual interest rate of 19 percent, plus extra initiation and monthly fees. Phones purchased through the scheme include the TNKO app from Trustonic, which lets the lender remotely restrict or lock the device if a payment is missed. Apple also offers a Managed Financing feature that can limit access to certain apps if payments fail.",
+   "based_on": "full_article",
+   "hard_words": [
+    {
+     "word": "instalments",
+     "meaning": "Regular periodic payments made to pay off the cost of a purchase over time."
+    },
+    {
+     "word": "outright",
+     "meaning": "Paying the complete cost immediately rather than in parts."
+    }
+   ],
+   "key_points": [
+    "iStore launched FinanceMe to let South African customers buy iPhones in monthly instalments.",
+    "The programme starts at R599 per month for a 128GB iPhone 15 over 36 months.",
+    "The financing carries an annual interest rate of 19 percent with extra fees.",
+    "The TNKO app allows lenders to remotely lock devices if payments are missed.",
+    "Applications require a South African ID, three months of bank statements and proof of residence."
+   ],
+   "why_it_matters": "This financing option makes expensive Apple devices more accessible to people in South Africa through smaller monthly payments. However, the high interest rate and device locking features mean buyers face significant financial commitments and risks if they miss payments.",
+   "cached": true,
+   "prompt_version": 3,
+   "quality": "ok"
+  },
+  "first_answer_s": null,
+  "cache_hit_s": 0.17361807823181152
+ },
+ "7:expert": {
+  "response": {
+   "level": "expert",
+   "tldr": "The iStore in South Africa has launched the FinanceMe program, allowing customers to purchase newer iPhone models through monthly instalments carrying a 19% interest rate.",
+   "summary": "The iStore in South Africa has introduced FinanceMe, a financing program that allows customers to acquire newer iPhone models through structured monthly instalments rather than immediate full payment. The offering begins at R599 per month for a 128GB iPhone 15 over a 36-month duration, resulting in total repayments of R21,564. The program also encompasses the 256GB iPhone 18 Pro Max at R1,159 per month and the 256GB iPhone Duo starting at R1,869 per month. Customers can select repayment terms of 12, 24, or 36 months, provide a deposit, or trade in an existing smartphone to decrease their monthly obligations. Furthermore, customers are permitted to settle their outstanding balance early without incurring penalty fees.\n\nTo manage credit risk, the financing mechanism incorporates remote device restriction technologies. Customers must install the TNKO app from UK-based Trustonic, which provides payment reminders and grants the financing provider the capability to remotely lock the device if an instalment is missed. Additionally, Apple has detailed a parallel feature called Managed Financing for participating resellers in South Africa. This system enrolls financed iPhones before initial setup, allowing lenders to activate Restricted Mode if payments are missed while maintaining essential services like Phone and Messages. The financing app cannot be removed, and even resetting the device does not eliminate these restrictions until the contract is completed.\n\nApplicants must visit iStore locations in South Africa, providing a South African ID, three months of bank statements, and proof of residence not older than three months, with all applications subject to approval. While the program lowers the barrier to entry by replacing large upfront costs with monthly commitments, the 19% annual interest rate, alongside additional initiation and monthly fees, means that extended financing significantly increases the overall acquisition cost.",
+   "based_on": "full_article",
+   "hard_words": [
+    {
+     "word": "Instalments",
+     "meaning": "Recurring scheduled payments made by a debtor to a creditor over a defined period to clear a total debt."
+    },
+    {
+     "word": "Managed Financing",
+     "meaning": "An Apple feature enabling participating resellers to enroll financed devices before setup and enforce operational restrictions if payments fail."
+    },
+    {
+     "word": "Restricted Mode",
+     "meaning": "A device state activated by a lender that limits access to certain applications and features while preserving essential services."
+    }
+   ],
+   "key_points": [
+    "The iStore launched FinanceMe to allow South African consumers to purchase newer iPhone models through monthly instalments.",
+    "The financing structure includes a 19% annual interest rate alongside additional initiation and monthly fees.",
+    "Risk mitigation is enforced through remote device management software, including the TNKO app and Apple Managed Financing, which can restrict device functionality upon missed payments.",
+    "Repayment options span 12, 24, or 36 months, with provisions for deposits, trade-ins, and early settlement without penalties.",
+    "Application requirements mandate local identification, banking history, and residency verification subject to formal approval."
+   ],
+   "why_it_matters": "The introduction of specialized device financing integrated with remote restriction technology highlights how consumer credit is expanding into premium hardware markets. By tying credit agreements directly to software-level device lockdowns, lenders and manufacturers can mitigate default risks while extending expensive technology to consumers who lack traditional financing access, shifting credit enforcement from legal repossession to digital control.",
+   "cached": true,
+   "prompt_version": 3,
+   "quality": "ok"
+  },
+  "first_answer_s": null,
+  "cache_hit_s": 0.16466641426086426
+ },
+ "8:beginner": {
+  "response": {
+   "level": "beginner",
+   "tldr": "UK researchers used a special plane to study electric charge and droplets in clouds.",
+   "summary": "On January 12, 2024, scientists from the University of Reading used a research plane to study clouds over southern England. They flew in and out of a cloud many times to measure electric charge and water drops. The study found that clouds with more charge at the top have bigger water drops. This new information can help scientists understand how clouds cool the planet and improve weather models. However, the FAAM Airborne Laboratory stopped flying on March 31, 2026, due to government funding cuts.",
+   "based_on": "full_article",
+   "hard_words": [
+    {
+     "word": "reflectivity",
+     "meaning": "how much light bounces off a cloud"
+    },
+    {
+     "word": "radiosondes",
+     "meaning": "weather instruments sent up on balloons"
+    },
+    {
+     "word": "autonomous",
+     "meaning": "technology that works on its own"
+    }
+   ],
+   "key_points": [
+    "Researchers studied electric charge in clouds.",
+    "The test flight happened on January 12, 2024.",
+    "Bigger drops were found with more charge."
+   ],
+   "why_it_matters": "Understanding how clouds work helps scientists make better weather and climate models. This can improve how we predict the weather every day.",
+   "cached": true,
+   "prompt_version": 3,
+   "quality": "ok"
+  },
+  "first_answer_s": null,
+  "cache_hit_s": 0.16022491455078125
+ },
+ "8:intermediate": {
+  "response": {
+   "level": "intermediate",
+   "tldr": "UK researchers used an aircraft to show that layer clouds with more electric charge at their tops contain larger droplets.",
+   "summary": "Researchers at the University of Reading used a research aircraft to measure atmospheric electricity in layer clouds. The FAAM Airborne Laboratory jet flew over southern England on January 12, 2024. The team measured cloud droplets and charge simultaneously while passing through the cloud tops multiple times. Weather balloons were also launched from the university campus to check the readings. The study was published in the journal Geophysical Research Letters in November.  The findings showed that clouds contained larger droplets when more electric charge was present at their tops. Droplet size affects how much sunlight a cloud reflects back into space. This new data can help scientists understand how clouds cool the planet. However, the FAAM Airborne Laboratory ceased operations on March 31, 2026 due to government funding cuts.",
+   "based_on": "full_article",
+   "hard_words": [
+    {
+     "word": "reflectivity",
+     "meaning": "a measure of how much light or radiation is reflected by a surface"
+    },
+    {
+     "word": "radiosondes",
+     "meaning": "weather instruments carried by balloons to measure atmospheric variables"
+    },
+    {
+     "word": "utilization",
+     "meaning": "the action of making practical and effective use of something"
+    }
+   ],
+   "key_points": [
+    "Researchers used a research aircraft to study electric charge in layer clouds.",
+    "The FAAM Airborne Laboratory jet flew over southern England on January 12, 2024.",
+    "Clouds contained larger droplets when more charge was present at their tops.",
+    "The findings can help scientists improve weather and climate models.",
+    "The FAAM Airborne Laboratory ceased operations on March 31, 2026 due to funding cuts."
+   ],
+   "why_it_matters": "These findings help scientists understand how clouds cool the planet by reflecting sunlight into space. This information can be used to improve weather and climate models.",
+   "cached": true,
+   "prompt_version": 3,
+   "quality": "ok"
+  },
+  "first_answer_s": null,
+  "cache_hit_s": 0.17909693717956543
+ },
+ "8:expert": {
+  "response": {
+   "level": "expert",
+   "tldr": "University of Reading researchers used a modified aircraft to discover that layer clouds with higher electric charges at their tops contain larger droplets.",
+   "summary": "Researchers at the University of Reading utilized a modified research aircraft equipped with atmospheric electricity measuring systems to investigate layer clouds over southern England. On January 12, 2024, the Facility for Airborne Atmospheric Measurements jet conducted repeated passes through the tops of extensive cloud layers while simultaneously measuring droplets, reflectivity, and charge. This aerial sampling was complemented by weather balloons launched from the university campus, allowing researchers to cross-reference readings from both platforms and observe significant variations in cloud charge that previous single-balloon studies could not capture. The findings, published in Geophysical Research Letters in November, demonstrated that stratus and stratocumulus clouds exhibited larger droplets when higher electric charges were present, with droplet sizes increasing by around 10 percent across the measured range. These charge measurements offer supplementary data on droplet size that conventional cloud measurements miss, potentially improving scientific understanding of how clouds reflect sunlight and cool the planet, and refining weather and climate models. Stakeholders involved included flight planners, aircrew, and mission scientists who coordinated complex operations beneath the busy airspace near Heathrow during turbulent conditions. However, the future of such airborne research remains uncertain following the cessation of operations for the FAAM Airborne Laboratory on March 31, 2026, due to government funding cuts, higher costs, and low planned utilization. The Natural Environment Research Council concluded that the aircraft no longer offered value for money, choosing instead to redirect investments toward autonomous technology, land-based capabilities, and remote sensing.",
+   "based_on": "full_article",
+   "hard_words": [
+    {
+     "word": "radiosondes",
+     "meaning": "Specially equipped weather balloons used to measure atmospheric parameters and transmit the data back to the surface."
+    },
+    {
+     "word": "stratocumulus",
+     "meaning": "A type of low, puffy, grey or whitish cloud layer that can produce precipitation in the form of drizzle."
+    },
+    {
+     "word": "reflectivity",
+     "meaning": "The fraction of incident electromagnetic radiation, such as sunlight, reflected by a surface or cloud back to space."
+    }
+   ],
+   "key_points": [
+    "Repeated aircraft passes through cloud tops revealed how much electric charge can vary within a single cloud formation.",
+    "Droplet sizes in stratus and stratocumulus clouds increased by approximately 10 percent across the range of measured electrical charges.",
+    "Combining specialized radiosondes with aircraft measurements captured charge, droplets, and reflectivity simultaneously for enhanced analysis.",
+    "The research provides additional information about droplet size that standard cloud measurement techniques cannot achieve.",
+    "Improved understanding of droplet reflectivity can help scientists refine how clouds are represented in weather and climate models.",
+    "The FAAM Airborne Laboratory ceased operations on March 31, 2026, due to funding cuts and a shift toward autonomous and land-based research."
+   ],
+   "why_it_matters": "Understanding the direct link between cloud electric charge and droplet size provides critical insights into how clouds cool the planet by reflecting sunlight. Refining these mechanisms allows scientists to improve weather and climate models, although the discontinuation of the FAAM Airborne Laboratory due to government funding cuts signals a strategic shift away from crewed aircraft toward autonomous technology, land-based capabilities, and remote sensing for future atmospheric research.",
+   "cached": true,
+   "prompt_version": 3,
+   "quality": "ok"
+  },
+  "first_answer_s": null,
+  "cache_hit_s": 0.15617847442626953
+ },
+ "9:beginner": {
+  "response": {
+   "level": "beginner",
+   "tldr": "Scientists used a new lure to attract a wild crown-of-thorns starfish.",
+   "summary": "Scientists want to protect the Great Barrier Reef from starfish that eat coral. A team tested a new lure made from natural scents in the water. A wild starfish swam right toward the lure during the trial. This test could help people find and stop starfish outbreaks much faster in the future.",
+   "based_on": "full_article",
+   "hard_words": [
+    {
+     "word": "crown-of-thorns",
+     "meaning": "a type of starfish that eats coral"
+    },
+    {
+     "word": "lure",
+     "meaning": "something that draws animals in"
+    },
+    {
+     "word": "lagoon",
+     "meaning": "a shallow body of water"
+    }
+   ],
+   "key_points": [
+    "Scientists tested a new lure on the Reef.",
+    "A wild starfish swam toward the scent.",
+    "The test helps protect the coral."
+   ],
+   "why_it_matters": "Saving the coral helps keep the ocean healthy for fish and people.",
+   "cached": true,
+   "prompt_version": 3,
+   "quality": "ok"
+  },
+  "first_answer_s": null,
+  "cache_hit_s": 0.1702103614807129
+ },
+ "9:intermediate": {
+  "response": {
+   "level": "intermediate",
+   "tldr": "Scientists successfully lured a wild crown-of-thorns starfish using natural chemicals to protect the Great Barrier Reef.",
+   "summary": "Australian scientists have successfully attracted a wild crown-of-thorns starfish using a new natural lure in the Great Barrier Reef. Dr Cherie Motti led the research team from the Australian Institute of Marine Science during a trial at the One Tree Island lagoon. The custom-built system released attractive scents into the water to influence the behaviour of the starfish. Footage showed the wild starfish moving towards the release system during this world-first field test.\n\nAdult crown-of-thorns starfish can consume up to 10m sq of coral each year and cause extensive coral loss. A fifth recorded outbreak since the 1960s is currently emerging in the northern area of the Reef. Future control efforts could become faster and more cost-effective if starfish move towards known locations. This successful trial builds on nearly a decade of collaborative research funded by government and foundation partnerships.",
+   "based_on": "full_article",
+   "hard_words": [
+    {
+     "word": "attractant",
+     "meaning": "A substance that draws creatures toward a specific location."
+    },
+    {
+     "word": "lagoon",
+     "meaning": "A shallow body of water protected by a reef."
+    }
+   ],
+   "key_points": [
+    "Scientists successfully lured a wild crown-of-thorns starfish in a world-first field trial.",
+    "The team used a custom-built system to release naturally derived chemical scents into the water.",
+    "Adult crown-of-thorns starfish can consume up to 10m sq of coral every year.",
+    "A fifth recorded outbreak is currently emerging in the northern part of the Great Barrier Reef.",
+    "The research aims to make future control efforts faster and more targeted."
+   ],
+   "why_it_matters": "This new method could help manage damaging starfish outbreaks on the Great Barrier Reef. Protecting coral from these outbreaks supports the long-term health of the marine ecosystem.",
+   "cached": true,
+   "prompt_version": 3,
+   "quality": "ok"
+  },
+  "first_answer_s": null,
+  "cache_hit_s": 0.16457557678222656
+ },
+ "9:expert": {
+  "response": {
+   "level": "expert",
+   "tldr": "Australian Institute of Marine Science researchers successfully conducted a world-first field trial using a natural attractant to lure a wild crown-of-thorns starfish away from coral.",
+   "summary": "Scientists at the Australian Institute of Marine Science have been investigating methods to lure crown-of-thorns starfish away from coral to protect the Great Barrier Reef. Dr Cherie Motti leads the research into utilizing a naturally derived crown-of-thorns lure to understand communication signals and manage outbreaks. During a field trial in the One Tree Island lagoon, a custom-built system released the attractant into the water and successfully filmed a wild starfish moving towards it.\n\nAdult crown-of-thorns starfish can consume up to 10m sq of coral a year, and large outbreaks can lead to extensive coral loss. The northern Reef is currently experiencing the emergence of a fifth recorded outbreak since the 1960s, according to the Australian Institute of Marine Science. This trial represents the culmination of close to a decade of research involving the Australian Institute of Marine Science, the Australian Research Council Centre of Excellence for Innovations in Protein and Peptide Science at The University of Queensland, and the University of Sydney.\n\nDespite this successful first field trial, much more testing remains necessary to determine if the method can reliably encourage starfish to move toward known locations. Researchers note that future control efforts could become faster, more targeted, and more cost-effective if this technology proves viable. The research operates as part of the COTS Control Innovation Program, which receives funding through the partnership between the Federal Government's Reef Trust and the Great Barrier Reef Foundation.",
+   "based_on": "full_article",
+   "hard_words": [
+    {
+     "word": "attractant",
+     "meaning": "A chemical substance that causes an organism to migrate or move toward its source."
+    },
+    {
+     "word": "lagoon",
+     "meaning": "A shallow body of water protected from a larger body of water by a sandbar, reef, or similar feature where the field trial took place."
+    },
+    {
+     "word": "outbreak",
+     "meaning": "A sudden, large increase in the population of crown-of-thorns starfish leading to extensive coral loss."
+    }
+   ],
+   "key_points": [
+    "Researchers successfully attracted a wild crown-of-thorns starfish in a world-first Reef field trial using a naturally derived chemical attractant.",
+    "The research investigates how starfish communicate through chemical signals to develop practical management tools for outbreaks.",
+    "Adult crown-of-thorns starfish pose a severe threat by consuming up to 10m sq of coral a year.",
+    "A fifth recorded outbreak since the 1960s is currently emerging in the northern Reef.",
+    "The project builds upon nearly a decade of collaborative research across multiple academic and scientific institutions.",
+    "Future control efforts could become faster, more targeted, and more cost-effective if the attractant technique proves successful in further testing."
+   ],
+   "why_it_matters": "The development of a practical, chemically derived attractant could significantly improve the efficiency and cost-effectiveness of managing crown-of-thorns starfish outbreaks, offering a new technological intervention to mitigate extensive coral loss on the Great Barrier Reef.",
+   "cached": true,
+   "prompt_version": 3,
+   "quality": "ok"
+  },
+  "first_answer_s": null,
+  "cache_hit_s": 0.17621064186096191
+ },
+ "10:beginner": {
+  "response": {
+   "level": "beginner",
+   "tldr": "NASA shared the first space pictures from the new Roman Space Telescope.",
+   "summary": "On Monday, NASA showed the first seven images from the Nancy Grace Roman Space Telescope in San Francisco. The telescope launched on August 30 on a SpaceX Falcon Heavy rocket and now sits 1.6 million kilometres from Earth. It took pictures of the Milky Way, the Carina Nebula Complex, and other galaxies. These photos show stars and gas clouds in great detail. Full science work starts on January 1, 2027, to help scientists learn more about space.",
+   "based_on": "full_article",
+   "hard_words": [
+    {
+     "word": "telescope",
+     "meaning": "a tool used to look at distant things in space"
+    },
+    {
+     "word": "galaxy",
+     "meaning": "a huge group of stars, gas, and dust"
+    },
+    {
+     "word": "nebula",
+     "meaning": "a large cloud of gas and dust in space"
+    }
+   ],
+   "key_points": [
+    "NASA revealed seven new telescope images on Monday.",
+    "The telescope orbits 1.6 million kilometres from Earth.",
+    "Full science operations begin on January 1, 2027."
+   ],
+   "why_it_matters": "This new telescope helps scientists learn how stars and planets form. It might find many new planets in space.",
+   "cached": true,
+   "prompt_version": 3,
+   "quality": "ok"
+  },
+  "first_answer_s": null,
+  "cache_hit_s": 0.1605548858642578
+ },
+ "10:intermediate": {
+  "response": {
+   "level": "intermediate",
+   "tldr": "NASA released the first images from the Nancy Grace Roman Space Telescope, showing detailed views of the Milky Way and distant galaxies.",
+   "summary": "NASA released seven initial images from the Nancy Grace Roman Space Telescope on Monday in San Francisco. The announcement took place at the American Geophysical Union annual meeting. The new observatory captured expansive views of the Milky Way, the Carina Nebula Complex, and distant galaxies. NASA Administrator Jared Isaacman stated that these images demonstrate the telescope capability to examine vast space regions. \n\n The telescope was named after Nancy Grace Roman, who served as NASA first chief astronomer. The mission aims to investigate dark matter, dark energy, and planets located beyond the solar system. The spacecraft launched on August 30 using a SpaceX Falcon Heavy rocket and operates far from Earth. Full science operations are scheduled to begin on January 1, 2027.",
+   "based_on": "full_article",
+   "hard_words": [
+    {
+     "word": "mosaic",
+     "meaning": "an image made by combining multiple separate fields of view"
+    },
+    {
+     "word": "coronagraph",
+     "meaning": "an instrument designed to suppress the light from a nearby star to help observe faint planets"
+    },
+    {
+     "word": "exoplanets",
+     "meaning": "planets located beyond the solar system"
+    }
+   ],
+   "key_points": [
+    "NASA revealed seven initial images from the Nancy Grace Roman Space Telescope on Monday.",
+    "The images show the Milky Way centre, the Carina Nebula Complex, and the Large Magellanic Cloud.",
+    "The telescope launched on August 30 aboard a SpaceX Falcon Heavy rocket.",
+    "Full science operations are expected to begin on January 1, 2027."
+   ],
+   "why_it_matters": "The Nancy Grace Roman Space Telescope provides unprecedented views of the universe with a large field of view. It will help scientists discover thousands of new planets and study the evolution of galaxies.",
+   "cached": true,
+   "prompt_version": 3,
+   "quality": "ok"
+  },
+  "first_answer_s": null,
+  "cache_hit_s": 0.1587367057800293
+ },
+ "10:expert": {
+  "response": {
+   "level": "expert",
+   "tldr": "NASA unveiled the first seven images from the Nancy Grace Roman Space Telescope during the American Geophysical Union annual meeting in San Francisco.",
+   "summary": "NASA released the initial images from the Nancy Grace Roman Space Telescope on Monday at the American Geophysical Union's Annual Meeting in San Francisco. The observatory demonstrated its capacity to survey large areas of the universe in remarkable detail across seven images revealing the Milky Way, distant galaxies, and star-forming regions.\n\nNASA Administrator Jared Isaacman stated that the images provide the first evidence of the telescope capabilities to examine vast stretches of space in unprecedented ways. One image captures the crowded centre of the Milky Way containing about 300 million stars through a mosaic of 28 separate fields of view. Another image shows the Carina Nebula Complex, which the telescope assembled in about nine hours. Additional images feature the Large Magellanic Cloud, the Fornax A galaxy with neighbor NGC 1317, and the Abell 3128 galaxy cluster located about 800 million light-years from Earth. Furthermore, a video from the Coronagraph Instrument demonstrated the suppression of light from Beta Carinae to help observe faint planets.\n\nCommissioning work continues following the launch on August 30 aboard a SpaceX Falcon Heavy rocket from a point about 1.6 million kilometres from Earth. Full science operations are scheduled to begin on January 1, 2027, with the mission designed to operate for at least five years while retaining fuel for a potential 22-year mission.",
+   "based_on": "full_article",
+   "hard_words": [
+    {
+     "word": "Coronagraph Instrument",
+     "meaning": "A technology designed to suppress the light from a nearby star to help scientists observe faint planets orbiting distant stars."
+    },
+    {
+     "word": "galaxy cluster",
+     "meaning": "A massive structure containing hundreds of galaxies, such as the Abell 3128 cluster located about 800 million light-years from Earth."
+    },
+    {
+     "word": "mosaic",
+     "meaning": "An image formed by combining multiple separate fields of view, such as the 28 fields used to capture the centre of the Milky Way."
+    }
+   ],
+   "key_points": [
+    "NASA unveiled seven images from the Nancy Grace Roman Space Telescope at the American Geophysical Union meeting in San Francisco.",
+    "The Milky Way image combines 28 separate fields of view to capture about 300 million stars.",
+    "The Carina Nebula Complex billion-pixel image was assembled in about nine hours.",
+    "The Coronagraph Instrument successfully demonstrated the ability to suppress light from Beta Carinae to observe faint planets.",
+    "The telescope operates about 1.6 million kilometres from Earth after launching on August 30 aboard a SpaceX Falcon Heavy rocket.",
+    "Full science operations are expected to begin on January 1, 2027, with a minimum mission duration of five years."
+   ],
+   "why_it_matters": "The Nancy Grace Roman Space Telescope expands humanity capability to survey the universe with a field of view about 100 times larger than Hubble. This observatory aims to investigate dark matter, dark energy, and tens of thousands of new exoplanets to provide extensive data on the formation and evolution of planetary systems and galaxies.",
+   "cached": true,
+   "prompt_version": 3,
+   "quality": "ok"
+  },
+  "first_answer_s": null,
+  "cache_hit_s": 0.25497937202453613
+ },
+ "11:beginner": {
+  "response": {
+   "level": "beginner",
+   "tldr": "The WHO says smoking cannabis probably causes cancer.",
+   "summary": "The World Health Organisation says smoking cannabis is probably linked to cancer. A group of twenty scientists looked at past studies on the drug. They found that smoke from cannabis can hurt the body. The team placed smoking cannabis in a group for things that are probably bad for human health. More tests will happen soon.",
+   "based_on": "full_article",
+   "hard_words": [
+    {
+     "word": "carcinogenic",
+     "meaning": "having the potential to cause cancer"
+    },
+    {
+     "word": "cannabis",
+     "meaning": "a drug that some people smoke"
+    },
+    {
+     "word": "scientists",
+     "meaning": "people who study science"
+    }
+   ],
+   "key_points": [
+    "The WHO studied smoking cannabis.",
+    "Scientists say it is probably carcinogenic.",
+    "More tests will happen soon."
+   ],
+   "why_it_matters": "This news helps people understand the health risks of smoking cannabis.",
+   "cached": true,
+   "prompt_version": 3,
+   "quality": "ok"
+  },
+  "first_answer_s": null,
+  "cache_hit_s": 0.2107241153717041
+ },
+ "11:intermediate": {
+  "response": {
+   "level": "intermediate",
+   "tldr": "The World Health Organisation states that smoking cannabis is probably carcinogenic to humans.",
+   "summary": "The World Health Organisation has determined for the first time that smoking cannabis is probably carcinogenic to humans. A working group of 20 scientists across 10 different countries reached this conclusion at the International Agency for Research on Cancer. A summary of these findings was published in The Lancet Oncology. The experts looked at past studies focusing on testicular cancer, which is the type most often linked with cannabis. The drug is now officially on the International Agency for Research on Cancer list of substances hazardous to human health.\n\nThe researchers noted that cannabis smoke contains particles and chemicals that can deposit in the respiratory tract. Smoking cannabis can trigger persistent inflammation and suppress the natural operation of the immune system. More than 70 per cent of cannabis users smoke the drug, according to statistics in the report. A full report with more details is due within the next 12 to 16 months.",
+   "based_on": "full_article",
+   "hard_words": [
+    {
+     "word": "carcinogenic",
+     "meaning": "Having the potential to cause cancer."
+    },
+    {
+     "word": "prevalent",
+     "meaning": "Widespread or commonly occurring in a particular area."
+    }
+   ],
+   "key_points": [
+    "The World Health Organisation stated smoking cannabis is probably carcinogenic to humans.",
+    "A working group of 20 scientists across 10 different countries reached this conclusion.",
+    "Cannabis smoking is classified as a group 2a substance by the International Agency for Research on Cancer.",
+    "Researchers focused in particular on testicular cancer during their review of past studies."
+   ],
+   "why_it_matters": "This classification places cannabis smoking on a hazardous health list monitored by international health experts. As usage grows globally, further research will clarify the full health impacts of smoking cannabis.",
+   "cached": true,
+   "prompt_version": 3,
+   "quality": "ok"
+  },
+  "first_answer_s": null,
+  "cache_hit_s": 0.3397636413574219
+ },
+ "11:expert": {
+  "response": {
+   "level": "expert",
+   "tldr": "The World Health Organisation has determined for the first time that smoking cannabis is probably carcinogenic to humans, placing it in the group 2a category.",
+   "summary": "A working group of 20 scientists across 10 different countries at the International Agency for Research on Cancer has determined that smoking cannabis is probably carcinogenic to humans. This conclusion was reached after reviewing multiple past studies across several decades, focusing in particular on testicular cancer, which is the type of cancer most often previously linked with cannabis. A summary of these findings has been published in The Lancet Oncology, with a full report due within the next 12 to 16 months.\n\nThe researchers assessed whether smoking cannabis through cigarettes, pipes, or water pipes has the biological potential to cause cancer, rather than evaluating individual chemical components like tetrahydrocannabinol or cannabidiol on their own. The assessment indicates that cannabis smoking produces rapid systemic exposure to cannabinoids and deposits particles, polycyclic aromatic hydrocarbons, and chemical toxicants into the respiratory tract. Potential mechanisms mentioned by the experts include persistent inflammation and the suppression of the natural operation of the immune system. Usage statistics show that cannabis is most prevalent in North America and some European countries, where between 1 and 7 per cent of the adult population report daily use, and more than 70 per cent of those users smoke the drug.\n\nDespite these findings, questions remain unconfirmed as the group did not assess how much cannabis smoking increased the risk of getting cancer or what exposure levels make development more likely. More evidence is still needed to make a ruling on other types of cancer, including lung cancer, and the current health data are not comprehensive enough to push cannabis into the group 1 category of substances that are definitely carcinogenic.",
+   "based_on": "full_article",
+   "hard_words": [
+    {
+     "word": "Carcinogenic",
+     "meaning": "Having the potential to cause cancer."
+    },
+    {
+     "word": "Tetrahydrocannabinol",
+     "meaning": "The psychoactive component found in cannabis."
+    },
+    {
+     "word": "Cannabidiol",
+     "meaning": "Another chemical compound found in cannabis alongside tetrahydrocannabinol."
+    }
+   ],
+   "key_points": [
+    "The International Agency for Research on Cancer classified cannabis smoking as a group 2a substance, meaning it is probably carcinogenic to humans.",
+    "The evaluation specifically targeted the act of smoking cannabis rather than isolated chemical compounds like tetrahydrocannabinol and cannabidiol.",
+    "Researchers identified biological mechanisms including persistent inflammation and the suppression of the immune system in exposed humans and experimental systems.",
+    "Usage data indicates that between 1 and 7 per cent of the adult population in North America and some European countries report daily use.",
+    "More than 70 per cent of individuals who take cannabis consume it by smoking, which was the exclusive method of consumption evaluated in the research.",
+    "Uncertainties remain regarding exact risk increases, exposure thresholds, and rulings on other malignancies such as lung cancer."
+   ],
+   "why_it_matters": "As cannabis becomes legal in more parts of the world for medical and recreational purposes, official classifications by the World Health Organisation provide critical baseline data for public health policies, ongoing scientific research, and consumer awareness regarding the potential health risks associated with smoking the drug.",
+   "cached": true,
+   "prompt_version": 3,
+   "quality": "ok"
+  },
+  "first_answer_s": null,
+  "cache_hit_s": 0.33573174476623535
+ },
+ "12:beginner": {
+  "response": {
+   "level": "beginner",
+   "tldr": "The Nigerian Thoracic Society asks for mandatory follow-up care for tuberculosis and pneumonia survivors.",
+   "summary": "The Nigerian Thoracic Society wants mandatory follow-up reviews for people recovering from tuberculosis and severe pneumonia. Experts say these lung infections can leave lasting damage even after treatment. The group met in Abuja from November 25 to 27, 2026, for a conference. Prof Musa Babashani and Dr Oluwafemi Ojo signed the final report. They also asked the government to add lung function tests in local health centers to help children and adults live healthier lives.",
+   "based_on": "full_article",
+   "hard_words": [
+    {
+     "word": "tuberculosis",
+     "meaning": "a serious disease that mainly affects the lungs."
+    },
+    {
+     "word": "pneumonia",
+     "meaning": "a lung infection that makes it hard to breathe."
+    },
+    {
+     "word": "spirometry",
+     "meaning": "a test used to check how well your lungs work."
+    }
+   ],
+   "key_points": [
+    "Experts want mandatory follow-up reviews for lung patients.",
+    "The conference was held in Abuja in November 2026.",
+    "The group urged better lung health care for children."
+   ],
+   "why_it_matters": "Getting proper follow-up care helps normal people catch lung damage early. This keeps patients healthy and prevents long-term breathing problems.",
+   "cached": true,
+   "prompt_version": 3,
+   "quality": "ok"
+  },
+  "first_answer_s": null,
+  "cache_hit_s": 0.14800405502319336
+ },
+ "12:intermediate": {
+  "response": {
+   "level": "intermediate",
+   "tldr": "The Nigerian Thoracic Society urged mandatory follow-up care for patients recovering from tuberculosis and severe pneumonia.",
+   "summary": "The Nigerian Thoracic Society called for mandatory follow-up reviews for patients recovering from tuberculosis and severe pneumonia. The society issued these recommendations in a communiqu\u00e9 after its 33rd Annual General Meeting and Scientific Conference held in Abuja from November 25 to 27, 2026. The document was signed by President Prof Musa Babashani and Secretary-General Dr Oluwafemi Ojo.\n\nThe society warned that these infections can leave lasting lung damage even after treatment. It urged the government to expand access to spirometry tests across primary and secondary healthcare facilities. The NTS also called for a National Child Lung Health Strategy to improve prevention, detection and management of respiratory conditions in children.",
+   "based_on": "full_article",
+   "hard_words": [
+    {
+     "word": "spirometry",
+     "meaning": "A test used to assess lung function."
+    },
+    {
+     "word": "sequelae",
+     "meaning": "A condition which is the consequence of a previous disease or injury."
+    },
+    {
+     "word": "pulmonary",
+     "meaning": "Relating to the lungs."
+    }
+   ],
+   "key_points": [
+    "The Nigerian Thoracic Society wants mandatory follow-up reviews for tuberculosis and severe pneumonia survivors.",
+    "The conference took place in Abuja from November 25 to 27, 2026.",
+    "The society urged the government to expand access to spirometry across primary and secondary healthcare facilities.",
+    "The NTS called for a National Child Lung Health Strategy focused on four pillars."
+   ],
+   "why_it_matters": "Detecting residual lung damage early prevents long-term respiratory complications in patients. Expanding lung health strategies and testing facilities across healthcare centres can significantly improve patient recovery outcomes in Nigeria.",
+   "cached": true,
+   "prompt_version": 3,
+   "quality": "ok"
+  },
+  "first_answer_s": null,
+  "cache_hit_s": 0.16994929313659668
+ },
+ "12:expert": {
+  "response": {
+   "level": "expert",
+   "tldr": "The Nigerian Thoracic Society urged the government to establish mandatory follow-up care for tuberculosis and severe pneumonia survivors to address undetected lung damage.",
+   "summary": "The Nigerian Thoracic Society issued a communiqu\u00e9 after its 33rd Annual General Meeting and Scientific Conference in Abuja, which took place from November 25 to 27, 2026. The conference was themed Advancing Respiratory Health in Nigeria: Closing the Gaps in Equitable Lung Care and was signed by society President Prof Musa Babashani and Secretary-General Dr Oluwafemi Ojo. The society highlighted that structured post-illness monitoring is currently absent for patients recovering from tuberculosis and severe pneumonia, leaving residual lung damage undetected.\n\nAccording to the society, early-life lung injuries cause structural and functional vulnerabilities that persist into adulthood. Adult respiratory clinics are increasingly managing chronic lung diseases that originated from unaddressed childhood respiratory events. Furthermore, routine school health screening programmes and paediatric clinical practices lack simple lung function assessments, which delays the detection of airway impairment.\n\nTo counter these systemic issues, the NTS demanded mandatory follow-up review protocols, expanded access to routine spirometry across primary and secondary healthcare facilities, and a National Child Lung Health Strategy based on prevention, protection, detection, and follow-up. The society also called for an update to the National Essential Medicines List, integrated tuberculosis management, longitudinal research, and increased investment in locally contextualised clinical trials.",
+   "based_on": "full_article",
+   "hard_words": [
+    {
+     "word": "spirometry",
+     "meaning": "A common office test used to assess how well lungs work by measuring the volume of air an individual can inhale or exhale."
+    },
+    {
+     "word": "sequelae",
+     "meaning": "A condition which is the consequence of a previous disease or injury."
+    },
+    {
+     "word": "pulmonary rehabilitation",
+     "meaning": "A comprehensive intervention involving exercise training, education, and behavior change designed to improve the physical and psychological condition of people with chronic respiratory disease."
+    }
+   ],
+   "key_points": [
+    "The Nigerian Thoracic Society demands mandatory follow-up reviews for patients recovering from tuberculosis and severe pneumonia to manage chronic sequelae early.",
+    "Early-life lung injuries and unaddressed childhood respiratory events frequently result in lifelong respiratory impairment managed in adult clinics.",
+    "Respiratory care in Nigeria remains heavily concentrated in tertiary hospitals with fragmented tuberculosis management and insufficient primary healthcare capacity.",
+    "The society advocates for the expansion of routine spirometry across primary and secondary healthcare facilities to improve early diagnosis.",
+    "A comprehensive National Child Lung Health Strategy anchored on prevention, protection, detection, and follow-up was proposed during the Abuja conference.",
+    "The communiqu\u00e9 calls for an urgent update of the National Essential Medicines List to include modern respiratory medicines and inhalers."
+   ],
+   "why_it_matters": "The recommendations target structural deficiencies in Nigeria's healthcare delivery by shifting focus from acute symptom resolution to long-term pulmonary preservation, potentially influencing national health policies, medicine access, and pediatric care standards.",
+   "cached": true,
+   "prompt_version": 3,
+   "quality": "ok"
+  },
+  "first_answer_s": null,
+  "cache_hit_s": 0.14441323280334473
+ },
+ "13:beginner": {
+  "response": {
+   "level": "beginner",
+   "tldr": "Wegovy helps women lose weight during all stages of menopause.",
+   "summary": "Novo Nordisk announced new analyses published in The Lancet. The studies show that a medicine named Wegovy helps women lose weight before, during, and after menopause. Women in Bagsv\u00e6rd, Denmark, and other places took the treatment. The research found that women taking semaglutide lost a large amount of weight. They also saw better health in blood pressure, blood sugar, and physical function.",
+   "based_on": "full_article",
+   "hard_words": [
+    {
+     "word": "Menopause",
+     "meaning": "The time in a woman's life when her monthly periods stop."
+    },
+    {
+     "word": "Semaglutide",
+     "meaning": "The active medicine found in Wegovy."
+    },
+    {
+     "word": "Obesity",
+     "meaning": "Having a very high amount of body fat."
+    }
+   ],
+   "key_points": [
+    "Wegovy helps women lose weight during menopause.",
+    "The new analyses were published in The Lancet.",
+    "Women also had better blood pressure and blood sugar."
+   ],
+   "why_it_matters": "This medicine can help women control their weight and health during a difficult life change.",
+   "cached": true,
+   "prompt_version": 3,
+   "quality": "ok"
+  },
+  "first_answer_s": null,
+  "cache_hit_s": 0.17608356475830078
+ },
+ "13:intermediate": {
+  "response": {
+   "level": "intermediate",
+   "tldr": "New analyses published in The Lancet show that Wegovy helps women lose substantial weight before, during, and after menopause.",
+   "summary": "Novo Nordisk announced that new analyses published in The Lancet Obstetrics, Gynaecology, and Women's Health show substantial weight loss for women taking Wegovy. The analyses looked at women with overweight or obesity without diabetes across premenopause, perimenopause, and postmenopause stages. Women taking semaglutide 2.4 mg lost an average of 16.5 to 17.8 percent of their weight after 68 weeks. Women taking semaglutide 7.2 mg lost an average of 19.7 to 22.6 percent of their weight after 72 weeks.\n\nWomen often experience changes in weight and body composition as they go through the menopause transition. The published research examined weight loss, health measures, and quality of life across the three menopausal stages. At least 74 percent of women in every menopausal group lost 10 percent or more of their starting weight after 68 weeks in the combined STEP results. Selected STEP analyses also reported improvements in waist circumference, blood pressure, blood lipids, blood sugar, and physical function.",
+   "based_on": "full_article",
+   "hard_words": [
+    {
+     "word": "menopause",
+     "meaning": "The time of life when a woman's menstrual periods stop permanently."
+    },
+    {
+     "word": "semaglutide",
+     "meaning": "The active medication ingredient used in Wegovy and Ozempic."
+    },
+    {
+     "word": "placebo",
+     "meaning": "An inactive substance given to patients in a trial instead of the real medicine."
+    }
+   ],
+   "key_points": [
+    "Analyses published in The Lancet show Wegovy helps women lose weight before, during, and after menopause.",
+    "Women taking semaglutide 2.4 mg lost an average of 16.5 to 17.8 percent of their starting weight after 68 weeks.",
+    "Women taking semaglutide 7.2 mg lost an average of 19.7 to 22.6 percent of their starting weight after 72 weeks.",
+    "At least 74 percent of women in every menopausal group lost 10 percent or more of their starting weight.",
+    "Analyses also reported improvements in waist circumference, blood pressure, blood lipids, blood sugar, and physical function."
+   ],
+   "why_it_matters": "These findings provide important data on how obesity treatments work for women across different stages of menopause. The research helps doctors understand weight management and related health measures for women experiencing menopausal transitions.",
+   "cached": true,
+   "prompt_version": 3,
+   "quality": "ok"
+  },
+  "first_answer_s": null,
+  "cache_hit_s": 0.16296958923339844
+ },
+ "13:expert": {
+  "response": {
+   "level": "expert",
+   "tldr": "New analyses published in The Lancet show that Novo Nordisk's Wegovy delivers substantial weight loss for women across all menopausal stages.",
+   "summary": "Novo Nordisk announced that exploratory post-hoc analyses of Wegovy were published in The Lancet Obstetrics, Gynaecology, and Women's Health. These analyses evaluated women with overweight or obesity without diabetes across three menopausal stages which include premenopause, perimenopause, and postmenopause.\n\nThe publications examined weight loss, cardiometabolic risk factors, and quality of life measures following treatment with semaglutide doses of 2.4 mg and 7.2 mg. Women taking semaglutide 2.4 mg from pooled STEP trials achieved average weight loss ranging from 16.5% to 17.8% after 68 weeks. Meanwhile, women taking semaglutide 7.2 mg in the STEP UP trial achieved average weight loss ranging from 19.7% to 22.6% after 72 weeks. At least 74% of women in every menopausal group lost 10% or more of their starting weight after 68 weeks in the combined STEP results.\n\nThe analyses also reported improvements in waist circumference, blood pressure, blood lipids, blood sugar, physical function, and weight-related quality of life. Exploratory STEP 1 analysis noted that some women reported fewer urinary incontinence episodes after 68 weeks. The published analyses did not compare the two doses directly.",
+   "based_on": "full_article",
+   "hard_words": [
+    {
+     "word": "post-hoc analyses",
+     "meaning": "Statistical evaluations performed on trial data after the study has been completed, often looking for patterns not originally planned."
+    },
+    {
+     "word": "cardiometabolic risk",
+     "meaning": "The likelihood of developing conditions related to the heart, blood vessels, and metabolism, such as diabetes and high blood pressure."
+    },
+    {
+     "word": "urinary incontinence",
+     "meaning": "The involuntary leakage of urine, which was reported less frequently by some women in the exploratory STEP 1 analysis."
+    }
+   ],
+   "key_points": [
+    "Exploratory post-hoc analyses on women taking Wegovy were published in The Lancet Obstetrics, Gynaecology, and Women's Health.",
+    "Wegovy 2.4 mg pooled STEP trials showed average weight loss ranging from 16.5% to 17.8% after 68 weeks.",
+    "Wegovy 7.2 mg STEP UP trial showed average weight loss ranging from 19.7% to 22.6% after 72 weeks.",
+    "At least 74% of women in every menopausal group lost 10% or more of their starting weight after 68 weeks in combined STEP results.",
+    "Selected STEP analyses reported improvements in waist circumference, blood pressure, blood lipids, blood sugar, physical function, and weight-related quality of life.",
+    "The analyses examined women with overweight or obesity without diabetes across premenopause, perimenopause, and postmenopause stages."
+   ],
+   "why_it_matters": "The publication adds clinical evidence regarding obesity and women's health across the menopause transition, demonstrating that pharmacological interventions like semaglutide can deliver substantial weight loss and related health improvements regardless of menopausal status.",
+   "cached": true,
+   "prompt_version": 3,
+   "quality": "ok"
+  },
+  "first_answer_s": null,
+  "cache_hit_s": 0.1718428134918213
+ },
+ "14:beginner": {
+  "response": {
+   "level": "beginner",
+   "tldr": "Lionel Messi will decide his football future year by year after a hard time.",
+   "summary": "Football star Lionel Messi says he will decide when to stop playing on a year by year basis. He had a hard year after his father Jorge died in August. Messi plays for Inter Miami and Argentina. He won a cup with his club and reached the World Cup final with his country. But he struggled physically and mentally because of his personal loss. Now he wants to take a break and find his love for the game again.",
+   "based_on": "full_article",
+   "hard_words": [
+    {
+     "word": "retirement",
+     "meaning": "stopping work or playing sports forever"
+    },
+    {
+     "word": "agent",
+     "meaning": "a person who helps manage a player's career"
+    },
+    {
+     "word": "international",
+     "meaning": "playing for your home country"
+    }
+   ],
+   "key_points": [
+    "Messi will decide his future year by year.",
+    "His father Jorge passed away in August.",
+    "He struggled with his physical and mental health."
+   ],
+   "why_it_matters": "This matters because fans want to know if their favorite sports star will keep playing soon. It shows how personal loss can affect anyone's work life.",
+   "cached": true,
+   "prompt_version": 3,
+   "quality": "ok"
+  },
+  "first_answer_s": null,
+  "cache_hit_s": 0.7607285976409912
+ },
+ "14:intermediate": {
+  "response": {
+   "level": "intermediate",
+   "tldr": "Lionel Messi stated he will evaluate his football career on a year by year basis following a difficult period.",
+   "summary": "Football player Lionel Messi announced he will decide on his retirement on a year by year basis. The star wants to rediscover his love for the sport after facing six very difficult months. During 2026, the athlete won the Campeones Cup with Inter Miami and led Argentina to the World Cup final. Despite these on-field achievements, he struggled both physically and mentally throughout the year.\n\nThe personal struggles followed the death of his father, Jorge, in August in Rosario, Argentina, after a long illness. Jorge had also acted as the forward's agent since he was 14. Messi explained that he was never able to be 100 percent fit or fully focused on football during the second half of the year due to these personal challenges. He now plans to take a break and try to enjoy the game again.",
+   "based_on": "full_article",
+   "hard_words": [
+    {
+     "word": "agent",
+     "meaning": "A person who acts on behalf of another professional, such as managing their career."
+    },
+    {
+     "word": "retirement",
+     "meaning": "The action of leaving one's job or career permanently."
+    }
+   ],
+   "key_points": [
+    "Lionel Messi will consider his football future on a year by year basis.",
+    "The 39-year-old experienced a difficult six months following the death of his father, Jorge, in August.",
+    "Messi won the Campeones Cup with Inter Miami and reached the World Cup final with Argentina in 2026.",
+    "The player admitted he was never able to be 100 percent fit or focused during the second half of the year.",
+    "He stated that he wants to take a break and find his desire and challenges for the game again."
+   ],
+   "why_it_matters": "This announcement gives fans insight into the career plans of one of the world's most famous football players. It highlights the heavy personal challenges that top athletes face away from the pitch.",
+   "cached": true,
+   "prompt_version": 3,
+   "quality": "ok"
+  },
+  "first_answer_s": null,
+  "cache_hit_s": 0.7117996215820312
+ },
+ "14:expert": {
+  "response": {
+   "level": "expert",
+   "tldr": "Lionel Messi announced he will evaluate his football retirement annually after enduring six difficult months following the death of his father.",
+   "summary": "Lionel Messi stated he will determine his continuation in professional football on an annual basis following a profoundly challenging period in his personal and professional life. Despite achieving notable on-field milestones in 2026, such as capturing the Campeones Cup with Inter Miami and advancing Argentina to the World Cup final, the player experienced severe physical and emotional fatigue. \n\nThe primary catalyst for this distress was the illness and subsequent death of his father, Jorge, who passed away in August in Rosario, Argentina, after a prolonged sickness. Jorge had managed his son's career as an agent since the forward was 14 years old. This personal tragedy necessitated multiple trips to Argentina, severely impacting Messi's ability to maintain peak physical condition and focus entirely on his athletic commitments during the second half of the year.\n\nThe stakeholders involved include Inter Miami, the Argentina national team, and Messi himself, who previously contemplated retiring from international football in August. While the first half of 2026 yielded strong performances up to the World Cup, the subsequent months were characterized by a struggle to regain enthusiasm and happiness on the pitch. The article notes that Messi was never able to be fully fit or concentrated during this latter period, leaving his long-term athletic trajectory entirely dependent on his ability to rediscover his former motivation.",
+   "based_on": "full_article",
+   "hard_words": [
+    {
+     "word": "Campeones Cup",
+     "meaning": "An annual North American football competition contested between the reigning champions of Major League Soccer and the Campe\u00f3n de Campeones of Liga MX."
+    },
+    {
+     "word": "agent",
+     "meaning": "A legal representative who manages a professional athlete's contract negotiations and career affairs."
+    }
+   ],
+   "key_points": [
+    "Lionel Messi evaluates his athletic future annually to rediscover his intrinsic motivation for the sport.",
+    "Personal bereavement heavily impacted his professional performance and physical conditioning during the latter half of the year.",
+    "The death of his father, who also served as his career agent since age 14, created significant emotional strain.",
+    "Constant international travel to visit his hospitalized father prevented him from achieving full physical and mental focus.",
+    "Despite these personal hardships, he secured the Campeones Cup with Inter Miami and reached the World Cup final with Argentina."
+   ],
+   "why_it_matters": "The decisions made by high-profile athletes regarding retirement directly impact the commercial valuation, competitive success, and global marketing strategies of both their club teams and national associations.",
+   "cached": true,
+   "prompt_version": 3,
+   "quality": "ok"
+  },
+  "first_answer_s": null,
+  "cache_hit_s": 0.16354870796203613
+ },
+ "15:beginner": {
+  "response": {
+   "level": "beginner",
+   "tldr": "South African rugby teams get ready for round two of the Champions Cup this weekend.",
+   "summary": "South African rugby teams are back for round two of the Champions Cup. The Lions will host Toulouse at home. The Bulls will travel to France to play Montpellier after a recent loss to the Lions. The Stormers face a tough match against Bordeaux B\u00e8gles in France while dealing with many injuries and a growing injury list.",
+   "based_on": "full_article",
+   "hard_words": [
+    {
+     "word": "Champions Cup",
+     "meaning": "a big rugby competition"
+    },
+    {
+     "word": "Springbok",
+     "meaning": "a top player for the national rugby team"
+    },
+    {
+     "word": "quarterfinals",
+     "meaning": "games played later to see who goes to the semis"
+    }
+   ],
+   "key_points": [
+    "The Lions play Toulouse at home.",
+    "The Bulls travel to play Montpellier.",
+    "The Stormers face Bordeaux B\u00e8gles in France."
+   ],
+   "why_it_matters": "Fans can watch their favorite teams play big games in Europe. These matches show how well local teams do against the best clubs.",
+   "cached": true,
+   "prompt_version": 3,
+   "quality": "ok"
+  },
+  "first_answer_s": null,
+  "cache_hit_s": 0.18523120880126953
+ },
+ "15:intermediate": {
+  "response": {
+   "level": "intermediate",
+   "tldr": "The Investec Champions Cup returns for Round Two this weekend, featuring upcoming matches for South African teams like the Lions, Bulls, and Stormers.",
+   "summary": "The Investec Champions Cup returns for Round Two action this weekend with South African teams eager to make a strong statement in the competition. The Lions and Bulls will play on Saturday while the Stormers face defending champions Bordeaux B&egrave;gles on Sunday. Ivan van Rooyen and his Lions squad will host Toulouse at 10Bet Ellis Park after recently beating the Bulls 39-30 at the same venue. The Lions previously suffered a 31-14 defeat against La Rochelle in their opening Pool match following the passing of lock Hyron Andrews.\n\nMeanwhile, the Bulls travel to France to play Montpellier after previously securing a dominant 56-20 win over Stade Fran''ais in the opening round. Johan Ackermann has called up some Springbok stars for this tricky away trip while managing a jam-packed schedule. The Stormers face a tough assignment against Bordeaux B&egrave;gles alongside a growing injury list after losing 24-38 to the Sharks in Durban last week. Coach Dobson must balance testing his squad depth against the defending champions while keeping a bigger picture in mind.",
+   "based_on": "full_article",
+   "hard_words": [
+    {
+     "word": "sojourn",
+     "meaning": "A temporary stay or visit in a particular place."
+    },
+    {
+     "word": "coy",
+     "meaning": "Reluctant to give details or reveal plans clearly."
+    },
+    {
+     "word": "zeal",
+     "meaning": "Great energy or enthusiasm shown in pursuit of a cause or objective."
+    }
+   ],
+   "key_points": [
+    "The Investec Champions Cup returns for Round Two action this weekend.",
+    "The Lions will host Toulouse at 10Bet Ellis Park on Saturday.",
+    "The Bulls travel to France to play Montpellier with some Springbok stars returning to the fold.",
+    "The Stormers face defending champions Bordeaux B&egrave;gles on Sunday while dealing with a growing injury list.",
+    "South African teams are aiming to build momentum and secure important victories in the tournament."
+   ],
+   "why_it_matters": "These matches in Round Two of the Investec Champions Cup will shape the standings for South African rugby teams in both pool and tournament progression. Strong performances away from home can secure vital positions ahead of upcoming fixtures in January and beyond.",
+   "cached": true,
+   "prompt_version": 3,
+   "quality": "ok"
+  },
+  "first_answer_s": null,
+  "cache_hit_s": 0.18021774291992188
+ },
+ "15:expert": {
+  "response": {
+   "level": "expert",
+   "tldr": "The Investec Champions Cup returns for Round Two, featuring South African teams like the Lions, Bulls, and Stormers facing challenging fixtures amidst injuries and squad rotations.",
+   "summary": "The Investec Champions Cup enters Round Two with South African franchises preparing for pivotal matches following demanding opening fixtures and domestic commitments. The Lions, currently sitting 6th in Pool 2, experienced a difficult start compounded by the passing of lock Hyron Andrews and a subsequent 31-14 defeat against La Rochelle, though they enter their home fixture against Toulouse with renewed confidence after defeating the Bulls 39-30. Meanwhile, the Bulls occupy 1st place in Pool 4 and look to rebound from their domestic loss to the Lions following a dominant 56-20 opening-round victory over Stade Fran\u00e7ais. Coach Johan Ackermann is navigating a congested schedule that features only one home game over the next eight weeks, bringing in Springbok stars for their match against Montpellier while managing injuries to players like Handre Pollard.\n\nElsewhere, the Stormers hold 1st place in Pool 3 but face a daunting assignment against defending champions Bordeaux B\u00e8gles alongside a concerning injury list. Following a 24-38 defeat to the Sharks that saw winger Seabelo Senatla leave on a medical cart in the 49th minute, coach Dobson must balance resting players for an upcoming derby against the Lions with integrating returning Springbok players who resumed training on Monday. Uncertainties remain regarding the exact squad selections for the weekend, the availability of specific players such as Morn\u00e9 van den Berg for the Lions, and how effectively each franchise can leverage squad depth across both the Champions Cup and the United Rugby Championship.",
+   "based_on": "full_article",
+   "hard_words": [
+    {
+     "word": "sojourn",
+     "meaning": "A temporary stay or visit in a foreign place, referring here to the teams traveling to Europe for away matches."
+    },
+    {
+     "word": "continuity",
+     "meaning": "The maintenance of continuous action and consistency, particularly in keeping the same squad selection across matches."
+    }
+   ],
+   "key_points": [
+    "South African franchises are managing dual commitments across the Investec Champions Cup and the United Rugby Championship.",
+    "The Lions are leveraging home-ground advantage at 10Bet Ellis Park against Toulouse after securing a morale-boosting victory over the Bulls.",
+    "The Bulls are relying on squad rotation and returning Springbok reinforcements to navigate a dense schedule that includes seven away games out of the next eight fixtures.",
+    "The Stormers face mounting injury concerns, including the loss of Seabelo Senatla, ahead of their encounter with defending champions Bordeaux B\u00e8gles.",
+    "Franchise coaches must balance immediate European ambitions against domestic fixtures, such as the upcoming derby between the Stormers and the Lions."
+   ],
+   "why_it_matters": "The performance of South African teams in the Investec Champions Cup impacts the global integration and competitive hierarchy of elite club rugby, testing whether regional squad depth can sustain simultaneous challenges in both European and domestic tournaments.",
+   "cached": true,
+   "prompt_version": 3,
+   "quality": "ok"
+  },
+  "first_answer_s": null,
+  "cache_hit_s": 0.18419218063354492
+ },
+ "16:beginner": {
+  "response": {
+   "level": "beginner",
+   "tldr": "La Scala opera house in Milan stops using blackface for its new show Otello.",
+   "summary": "Milan opera house La Scala is putting on a new show called Otello on Monday. For the first time in its history, the lead singer will not use blackface makeup. Director Damiano Michieletto chose to show the character is an outsider by making him look dirty and in rags instead of painting his skin. Opera leaders say this change matches modern goals for inclusion. Some people in Italy view dark makeup only as a stage trick, but global opera groups now avoid it.",
+   "based_on": "full_article",
+   "hard_words": [
+    {
+     "word": "opera",
+     "meaning": "a play where actors sing all their words with music"
+    },
+    {
+     "word": "blackface",
+     "meaning": "dark makeup used by white actors to look like a Black person"
+    },
+    {
+     "word": "director",
+     "meaning": "the person in charge of how a play looks"
+    }
+   ],
+   "key_points": [
+    "La Scala will not use blackface for Otello.",
+    "Director Damiano Michieletto shows difference with dirty clothes.",
+    "The new opera season opens on Monday."
+   ],
+   "why_it_matters": "Changes in famous art shows help shape how people around the world talk about fairness and race today.",
+   "cached": true,
+   "prompt_version": 3,
+   "quality": "ok"
+  },
+  "first_answer_s": null,
+  "cache_hit_s": 0.15827393531799316
+ },
+ "16:intermediate": {
+  "response": {
+   "level": "intermediate",
+   "tldr": "La Scala opens its new season with Verdi's Otello without using blackface for the first time in its history.",
+   "summary": "Milan opera house La Scala is opening its new season on Monday with Verdi's opera Otello. For the first time in the history of the opera house, the title role will not use blackface makeup. American tenor Brian Jagde will play the lead role in a dark production directed by Damiano Michieletto. Blackface has largely disappeared from Western opera stages in recent years. Companies are moving away from practices seen as racist or degrading amid a broader push for diversity.\n\nIn this new staging set at the beginning of the 20th century, Otello's otherness is shown through his battle-hardened appearance instead of skin color. The production also addresses the issue of femicide, which is a relevant social debate in Italy. Official statistics show that on average a woman is killed every three days in the country. The story explores what happens when the human mind loses rationality and produces monsters.",
+   "based_on": "full_article",
+   "hard_words": [
+    {
+     "word": "blackface",
+     "meaning": "The practice of painting a performer's skin black to portray a person of color."
+    },
+    {
+     "word": "femicide",
+     "meaning": "The intentional killing of women."
+    },
+    {
+     "word": "superintendent",
+     "meaning": "A person with supervisory authority over an institution."
+    }
+   ],
+   "key_points": [
+    "La Scala opens its new season on Monday with Verdi's Otello in Milan.",
+    "The production does not use blackface for the first time in the opera house history.",
+    "Director Damiano Michieletto shows Otello's otherness through a battle-hardened appearance instead of skin color.",
+    "The production addresses the issue of femicide during a relevant social debate in Italy."
+   ],
+   "why_it_matters": "The change at La Scala reflects a wider cultural shift away from traditional practices in Western performing arts. It also highlights ongoing discussions about racism, diversity, and social issues like femicide in modern society.",
+   "cached": true,
+   "prompt_version": 3,
+   "quality": "ok"
+  },
+  "first_answer_s": null,
+  "cache_hit_s": 0.15067625045776367
+ },
+ "16:expert": {
+  "response": {
+   "level": "expert",
+   "tldr": "La Scala abandons the use of blackface for its new production of Verdi's Otello, marking a historic shift for the opera house.",
+   "summary": "La Scala is opening its new season in Milan on Monday with a dark, modern production of Verdi's Otello directed by Damiano Michieletto. For the first time in the opera house's history, the title role will not use blackface, breaking with a tradition that was still upheld during the 2001 production performed by Placido Domingo. American tenor Brian Jagde will play the lead role without his skin painted black. Superintendent Fortunato Ortombina stated earlier this year that the character transcends skin color, reflecting a broader push for diversity and inclusion that has largely eliminated blackface from Western opera stages.\n\nThe decision has sparked international attention while generating little controversy in Italy. Soprano Eleonora Buratto noted that Italians generally lack the cultural context of suffering associated with blackface, viewing it historically as a theatrical trick. In contrast, tenor Francesco Meli argued at La Fenice in Venice in 2024 that skin color is central to the dramatic tension between the outsider Otello and the treacherous Venetian character Iago. In the new staging set at the beginning of the 20th century, director Michieletto conveys Otello's otherness through his battle-hardened and blood-covered appearance rather than pigmentation, while the Venetian aristocracy wears elegant ivory tones. Official statistics show that in Italy, a woman is killed every three days, making the opera's exploration of femicide particularly relevant to contemporary social debates. The production also features conductor Myung-Whun Chung making his debut as La Scala's new music director.",
+   "based_on": "full_article",
+   "hard_words": [
+    {
+     "word": "blackface",
+     "meaning": "The theatrical practice of darkening a performer's skin to portray a non-white character."
+    },
+    {
+     "word": "femicide",
+     "meaning": "The intentional killing of women because they are women."
+    },
+    {
+     "word": "tenor",
+     "meaning": "A type of classical male singing voice higher than baritone."
+    }
+   ],
+   "key_points": [
+    "La Scala eliminated blackface for the first time in its history for its new production of Verdi's Otello.",
+    "Director Damiano Michieletto conveys the character's outsider status through a battle-hardened appearance instead of skin makeup.",
+    "Stakeholders hold divergent views on the cultural significance of blackface, contrasting Italian theatrical traditions with international anti-racism standards.",
+    "The production integrates contemporary social debates by addressing femicide and domestic violence, aligning with official Italian statistics.",
+    "Conductor Myung-Whun Chung makes his debut as La Scala's new music director during this seasonal opening."
+   ],
+   "why_it_matters": "The elimination of blackface at a premier institution like La Scala demonstrates how major cultural establishments are aligning historic artistic works with modern global standards of diversity and inclusion, while navigating distinct regional interpretations of theatrical traditions.",
+   "cached": true,
+   "prompt_version": 3,
+   "quality": "ok"
+  },
+  "first_answer_s": null,
+  "cache_hit_s": 0.16167449951171875
+ },
+ "17:beginner": {
+  "response": {
+   "level": "beginner",
+   "tldr": "The famous music group BTS started its tour in Bangkok and made fans very happy.",
+   "summary": "The music group BTS played three big shows in Bangkok last week. It was their first time back in Thailand as a full group in seven years. Fans filled the stadium and sang a happy birthday song for member Jin. Lisa from the group Blackpink also went to the show to watch. Fans put up big signs and ads all over the city for Jin. The group will also play shows in Malaysia, Singapore, and Indonesia soon.",
+   "based_on": "full_article",
+   "hard_words": [
+    {
+     "word": "Stadium",
+     "meaning": "a very large place for sports and shows"
+    },
+    {
+     "word": "Concert",
+     "meaning": "a live music show"
+    },
+    {
+     "word": "Military",
+     "meaning": "the armed forces of a country"
+    }
+   ],
+   "key_points": [
+    "BTS played three sold-out concerts in Bangkok.",
+    "Member Jin celebrated his birthday during the trip.",
+    "The band will also perform in Singapore."
+   ],
+   "why_it_matters": "Big music tours can bring many people to a city. This helps local hotels and shops get more business.",
+   "cached": true,
+   "prompt_version": 3,
+   "quality": "ok"
+  },
+  "first_answer_s": null,
+  "cache_hit_s": 0.16083312034606934
+ },
+ "17:intermediate": {
+  "response": {
+   "level": "intermediate",
+   "tldr": "BTS started its South-East Asian tour in Bangkok with sold-out shows, fan celebrations, and a visit from Blackpink member Lisa.",
+   "summary": "K-pop group BTS performed three sold-out concerts at Rajamangala National Stadium in Bangkok on Dec 3, 5, and 6. This marked the group's return to Thailand as a full group for the first time in seven years. Blackpink member Lisa attended the concert on Dec 6 and posted a photo with BTS members Jungkook and J-Hope online. Member Jin celebrated his 34th birthday on Dec 4, receiving special tributes from fans who sang to him and placed a birthday crown on his head during the show.\n\nFans organised large-scale birthday advertising campaigns across Bangkok, including billboards, digital ads, and decorated tuk-tuks. Local businesses and fans also arranged free shuttle buses, meals, and drinks for concertgoers, while shopping malls lit up their buildings in purple. Following Bangkok, BTS will perform in Kuala Lumpur and Singapore, where international flight and hotel bookings have surged in response to the upcoming concerts.",
+   "based_on": "full_article",
+   "hard_words": [
+    {
+     "word": "tribute",
+     "meaning": "An act or statement showing gratitude, respect, or admiration."
+    },
+    {
+     "word": "surge",
+     "meaning": "A sudden large increase in number or amount."
+    }
+   ],
+   "key_points": [
+    "BTS held three sold-out concerts at Rajamangala National Stadium in Bangkok on Dec 3, 5, and 6.",
+    "Blackpink member Lisa attended the Dec 6 concert and shared a photo with Jungkook and J-Hope.",
+    "Member Jin celebrated his 34th birthday on Dec 4, with fans organising citywide birthday campaigns.",
+    "Thai fans provided free shuttle buses, meals, and drinks for visitors coming to the concerts.",
+    "The upcoming Singapore concerts have caused a surge in international flight and hotel bookings."
+   ],
+   "why_it_matters": "The BTS tour brings major economic benefits and tourism boosts to cities across South-East Asia. It highlights the massive global influence of K-pop music and dedicated fan communities.",
+   "cached": true,
+   "prompt_version": 3,
+   "quality": "ok"
+  },
+  "first_answer_s": null,
+  "cache_hit_s": 0.14918923377990723
+ },
+ "17:expert": {
+  "response": {
+   "level": "expert",
+   "tldr": "BTS commenced the South-East Asian leg of its Arirang world tour in Bangkok with sold-out stadium performances and extensive fan celebrations.",
+   "summary": "K-pop group BTS initiated the South-East Asian leg of its Arirang world tour by holding three sold-out concerts at Rajamangala National Stadium in Bangkok on Dec 3, 5 and 6. This marked the group's return to Thailand as a full ensemble for the first time in seven years. The concerts coincided with member Jin celebrating his 34th birthday on Dec 4, prompting extensive fan-led advertising campaigns across Bangkok, including billboards, digital displays at MBK Center and Union Mall, and decorated transport. Blackpink member Lisa attended the Dec 6 concert and shared photos with BTS members Jungkook and J-Hope on Instagram. Thai fans also organized welcoming initiatives, such as free electric bus shuttles, meals, and building illuminations in purple at Siam Paragon and Samyan Mitrtown.\n\nFollowing the Bangkok performances, excitement increased for upcoming shows in Kuala Lumpur, Malaysia, on Dec 12 and 13, and four concerts at the National Stadium in Singapore on Dec 17, 19, 20 and 22. Data released in October by travel technology company Amadeus and cited by Big Hit Music showed that international flight bookings for arrivals in Singapore between Dec 16 and 23 increased 62% compared with the same period in 2025. Furthermore, advance hotel bookings rose by an average of 49% year-on-year, while travel platform Agoda reported that accommodation searches for the concert dates increased 63% compared to in 2025. The South-East Asian tour leg will conclude with concerts in Jakarta, Indonesia, later in December.",
+   "based_on": "full_article",
+   "hard_words": [
+    {
+     "word": "Arirang",
+     "meaning": "The name of the world tour undertaken by the music group BTS."
+    },
+    {
+     "word": "Weverse",
+     "meaning": "A global fan community platform used by artists to post messages and communicate with supporters."
+    }
+   ],
+   "key_points": [
+    "BTS performed its first full-group concerts in Thailand in seven years at Rajamangala National Stadium.",
+    "Member Jin celebrated his 34th birthday during the Bangkok tour stop, generating extensive citywide fan advertisements and stadium tributes.",
+    "Blackpink member Lisa attended the Dec 6 concert and publicly shared her support on Instagram.",
+    "Local fan initiatives in Bangkok included free electric bus shuttles, meals, and purple illuminations at major shopping malls.",
+    "International flight bookings for Singapore arrivals between Dec 16 and 23 increased 62% compared with the same period in 2025 ahead of the group's upcoming concerts."
+   ],
+   "why_it_matters": "The international music tour generates substantial economic activity in the hospitality and travel sectors across South-East Asia, driving measurable surges in flight bookings, advance hotel reservations, and accommodation searches in host cities like Singapore.",
+   "cached": true,
+   "prompt_version": 3,
+   "quality": "ok"
+  },
+  "first_answer_s": null,
+  "cache_hit_s": 0.1494741439819336
+ },
+ "18:beginner": {
+  "response": {
+   "level": "beginner",
+   "tldr": "Ireland plans to give women five days of paid leave for an early miscarriage starting next year.",
+   "summary": "The Irish Government plans to introduce Pregnancy Loss Leave next year. Women who have an early miscarriage before 23 weeks will get five days of paid leave. Right now, there is no paid leave for early pregnancy loss. Minister Peter Burke says one in four pregnancies can end in a miscarriage. The new leave will be paid by the employer at 70% of the daily rate capped at \u20ac110 a day. The Miscarriage Association of Ireland welcomes the plan. Similar rules exist in Malta and Northern Ireland.",
+   "based_on": "full_article",
+   "hard_words": [
+    {
+     "word": "miscarriage",
+     "meaning": "When a pregnancy ends early by itself."
+    },
+    {
+     "word": "gestation",
+     "meaning": "The time a baby grows inside the mother."
+    },
+    {
+     "word": "cabinet",
+     "meaning": "A group of top government leaders."
+    }
+   ],
+   "key_points": [
+    "Women can get five days paid leave.",
+    "The loss must happen before 23 weeks.",
+    "Minister Peter Burke brought the plan."
+   ],
+   "why_it_matters": "This new rule helps working women take time off to heal and grieve after an early miscarriage without losing pay. It also helps remove shame about pregnancy loss at work.",
+   "cached": true,
+   "prompt_version": 3,
+   "quality": "ok"
+  },
+  "first_answer_s": null,
+  "cache_hit_s": 0.16234350204467773
+ },
+ "18:intermediate": {
+  "response": {
+   "level": "intermediate",
+   "tldr": "The Government plans to introduce five days of paid leave for women who suffer an early miscarriage next year.",
+   "summary": "The Government is planning to introduce Pregnancy Loss Leave for women who experience an early miscarriage starting next year. The Cabinet was expected to approve plans for five days of paid leave for losses occurring before 23 weeks. Currently, maternity leave only applies to miscarriages after 23 weeks, leaving no formal provision for earlier losses. Minister for Enterprise Peter Burke stated that one in four pregnancies can end in a miscarriage. The new leave will be paid by employers at 70% of the daily rate capped at \u20ac110 a day. Medical certification will be required for the leave.\n\nThe Miscarriage Association of Ireland welcomed the announcement as a positive step forward. Chairperson Jennifer Duggan noted that a longer period of paid leave is ultimately needed. The Association also hopes for the introduction of a pregnancy loss certificate. Opposition parties had previously called for longer periods of leave. Similar initiatives already exist in Malta and Northern Ireland.",
+   "based_on": "full_article",
+   "hard_words": [
+    {
+     "word": "gestation",
+     "meaning": "the process of carrying a developing baby in the womb"
+    },
+    {
+     "word": "taboo",
+     "meaning": "a social custom that prevents people from talking about a subject"
+    },
+    {
+     "word": "statutory",
+     "meaning": "required or permitted by law"
+    }
+   ],
+   "key_points": [
+    "The Cabinet expected to approve plans for Pregnancy Loss Leave.",
+    "Workers will receive five days of paid leave for losses before 23 weeks.",
+    "The leave will be paid by employers at 70% of the daily rate capped at \u20ac110 a day.",
+    "Medical certification will be required to access the leave.",
+    "Similar initiatives exist in Malta and Northern Ireland."
+   ],
+   "why_it_matters": "This new policy officially recognises the emotional impact of early pregnancy loss in the workplace. It gives families time to grieve while removing some of the workplace silence surrounding miscarriages.",
+   "cached": true,
+   "prompt_version": 3,
+   "quality": "ok"
+  },
+  "first_answer_s": null,
+  "cache_hit_s": 0.1580665111541748
+ },
+ "18:expert": {
+  "response": {
+   "level": "expert",
+   "tldr": "The Irish government plans to introduce five days of paid Pregnancy Loss Leave next year for women experiencing an early miscarriage before 23 weeks.",
+   "summary": "The Cabinet was expected to approve plans to introduce Pregnancy Loss Leave for women who experience an early miscarriage from next year. Under current regulations, women are entitled to maternity leave if a miscarriage occurs after 23 weeks, but there is no statutory provision for leave in cases prior to this threshold. Minister for Enterprise Peter Burke brought forward the bill, which has received approval for priority drafting and follows similar initiatives implemented in Malta and Northern Ireland.\n\nMinister Burke noted that one in four pregnancies can end in a miscarriage, highlighting the necessity to remove workplace taboos and provide time for grieving. The proposed legislation provides five days paid leave per year for individuals experiencing pregnancy loss prior to 23 weeks gestation. Employers will cover the cost of the leave at 70% of the daily rate, capped at \u20ac110 per day, matching statutory sick leave, and the provision requires medical certification. Last month, Minister for Social Protection Dara Calleary indicated that a baby loss certificate would also be introduced to formally acknowledge losses before 24 weeks of pregnancy.\n\nDespite the cabinet's expected approval, political debate continues regarding the adequacy of the proposed duration. The Miscarriage Association of Ireland welcomed the step while arguing that a longer period of paid leave is ultimately necessary. Simultaneously, the Labour Party has advocated for up to 20 days of paid leave to recover from a miscarriage alongside up to ten days off for IVF treatment, while Sinn F\u00e9in has also previously called for similar measures.",
+   "based_on": "full_article",
+   "hard_words": [
+    {
+     "word": "gestation",
+     "meaning": "The period of time between conception and birth during which a fetus develops within the womb."
+    },
+    {
+     "word": "statutory sick leave",
+     "meaning": "Mandatory paid time off provided by employers to employees who are unable to work due to illness, regulated by law."
+    }
+   ],
+   "key_points": [
+    "The Cabinet expected to approve plans for Pregnancy Loss Leave offering five days of paid leave for women experiencing an early miscarriage before 23 weeks.",
+    "Current statutory rules only provide maternity leave for miscarriages occurring after 23 weeks, leaving a regulatory gap for earlier losses.",
+    "The proposed leave will be funded by employers at 70% of the daily rate capped at \u20ac110 a day and requires medical certification.",
+    "Minister for Social Protection Dara Calleary previously indicated plans for a baby loss certificate acknowledging losses before 24 weeks of pregnancy.",
+    "Stakeholders like the Miscarriage Association of Ireland and political entities such as the Labour Party argue that the five-day duration is insufficient and advocate for extended provisions.",
+    "The initiative aligns Ireland with similar policy developments previously established in Malta and Northern Ireland."
+   ],
+   "why_it_matters": "The introduction of formal Pregnancy Loss Leave addresses a significant regulatory gap in workplace policy, shifting institutional recognition of early miscarriage and potentially reducing the associated professional and social stigma faced by affected families.",
+   "cached": true,
+   "prompt_version": 3,
+   "quality": "ok"
+  },
+  "first_answer_s": null,
+  "cache_hit_s": 0.15640020370483398
+ },
+ "19:beginner": {
+  "response": {
+   "level": "beginner",
+   "tldr": "New Zealand agency says no to lower speed limit in T\u0101kaka.",
+   "summary": "The local board in Golden Bay asked to lower the speed limit on the main street in T\u0101kaka from 50kmh to 30kmh. The town gets very busy in summer with thousands of visitors and large trucks. The New Zealand Transport Agency rejected the request because of new rules. Board chair Grant Knowles is sad about the news, but he hopes things might change later on.",
+   "based_on": "full_article",
+   "hard_words": [
+    {
+     "word": "rejected",
+     "meaning": "Said no to a request."
+    },
+    {
+     "word": "commercial",
+     "meaning": "Relating to business or trade."
+    },
+    {
+     "word": "pedestrians",
+     "meaning": "People who are walking."
+    },
+    {
+     "word": "criteria",
+     "meaning": "Rules used to make a decision."
+    }
+   ],
+   "key_points": [
+    "Golden Bay board asked for a lower speed limit.",
+    "New Zealand Transport Agency rejected the request.",
+    "Grant Knowles hopes rules might change later."
+   ],
+   "why_it_matters": "People walking and riding bikes on the main street will need to keep watching out for fast cars and big trucks. Drivers must stay careful and drive safely to protect everyone in town.",
+   "cached": true,
+   "prompt_version": 3,
+   "quality": "ok"
+  },
+  "first_answer_s": null,
+  "cache_hit_s": 0.16319751739501953
+ },
+ "19:intermediate": {
+  "response": {
+   "level": "intermediate",
+   "tldr": "The New Zealand Transport Agency rejected a request by Golden Bay's community board to lower Takaaka's main street speed limit.",
+   "summary": "The New Zealand Transport Agency has rejected a community board request to lower the speed limit in Takaka from 50kmh to 30kmh. State Highway 60 runs through the town and gets very busy during the summer season. Board chair Grant Knowles stated that large stock trucks and other vehicles drive fast down the narrow street. He noted that close misses had happened between vehicles, cyclists, and pedestrians using the area.\n\nLocal groups had repeatedly asked for a safer speed limit to protect people shopping and walking. The board argued that a lower limit would fit the street dual function as a highway and a shopping area. However, the transport agency stated the drop cannot be progressed under current speed limit rules. Knowles expressed disappointment with the decision but hopes future policy changes might allow a new assessment.",
+   "based_on": "full_article",
+   "hard_words": [
+    {
+     "word": "stock trucks",
+     "meaning": "Large vehicles used for transporting farm animals."
+    },
+    {
+     "word": "commercial traffic",
+     "meaning": "Vehicles used for business or trade purposes."
+    }
+   ],
+   "key_points": [
+    "The New Zealand Transport Agency rejected a request to lower the speed limit on Takaaka's main street.",
+    "The Golden Bay community board wanted the limit reduced from 50kmh to 30kmh along State Highway 60.",
+    "Board chair Grant Knowles pointed out narrow streets and heavy traffic mixing with pedestrians and cyclists.",
+    "The transport agency said the speed reduction cannot go ahead under the current speed limit rules."
+   ],
+   "why_it_matters": "The decision keeps the current speed limit on a busy street shared by pedestrians and heavy vehicles. It highlights ongoing debates over local safety measures versus national transport rules in New Zealand towns.",
+   "cached": true,
+   "prompt_version": 3,
+   "quality": "ok"
+  },
+  "first_answer_s": null,
+  "cache_hit_s": 0.16178584098815918
+ },
+ "19:expert": {
+  "response": {
+   "level": "expert",
+   "tldr": "The New Zealand Transport Agency has rejected a community board request to reduce the speed limit on T\u0101kaka's main street from 50kmh to 30kmh.",
+   "summary": "The Golden Bay community board formally requested that the New Zealand Transport Agency lower the speed limit from 50kmh to 30kmh along State Highway 60, also known as Commercial Street, between Motupipi Street and Reilly Street. Board chair Grant Knowles argued that the narrow street functions as both a busy state highway and a local shopping precinct, creating significant safety risks when large stock trucks mix with vulnerable road users like pedestrians, cyclists, children, and tourists. The area experiences severe seasonal congestion, with an additional 20,000 visitors flooding Golden Bay during the summer months alongside heavy commercial traffic heading north toward Collingwood and coastal settlements.\n\nStakeholders expressed differing perspectives regarding the proposed traffic calming measures. While the community board emphasized numerous close calls and advocated for year-round protection, local business representatives like Cheryl Elsey of the Golden Bay Promotion Association suggested that a permanent reduction might antagonize residents because congestion naturally forces slower driving during peak holiday periods. Furthermore, the Tasman District Council had previously adopted a walking and cycling strategy four years earlier that supported a 30kmh limit to safeguard non-motorized transport while maintaining parking.\n\nDespite acknowledging local safety concerns for pedestrians and cyclists within the commercial centre, the transport agency officially rejected the reduction because it failed to meet the criteria established under the Land Transport Rule: Setting of Speed Limits 2024. Consequently, the proposal cannot proceed at this time, though the agency agreed to retain the request on file should regulatory frameworks or road environments evolve. Board leadership expressed disappointment with the decision while indicating that future developments, such as the upcoming National Policy Statement on roading, might provide renewed opportunities for reconsideration.",
+   "based_on": "full_article",
+   "hard_words": [
+    {
+     "word": "State Highway",
+     "meaning": "A major public road managed at the national level that connects important cities, regions, and commercial transport routes."
+    },
+    {
+     "word": "Land Transport Rule",
+     "meaning": "A formal regulatory instrument established by government authorities to govern specific transport activities and safety standards."
+    }
+   ],
+   "key_points": [
+    "The Golden Bay community board sought to reduce the speed limit on a dual-function state highway and shopping street from 50kmh to 30kmh.",
+    "Seasonal population surges bring 20,000 extra summer visitors who mix with heavy commercial vehicles such as stock trucks and milk tankers.",
+    "Local stakeholders held divergent views, with business representatives warning that year-round restrictions might frustrate residents during off-peak times.",
+    "The New Zealand Transport Agency rejected the application because it did not align with the criteria specified in the Land Transport Rule: Setting of Speed Limits 2024.",
+    "Historical local planning documents previously supported a 30kmh limit to protect cyclists and pedestrians while preserving parking access.",
+    "Board leadership intends to monitor upcoming policy shifts, including the forthcoming National Policy Statement on roading, for future advocacy opportunities."
+   ],
+   "why_it_matters": "The decision highlights the ongoing tension between national transport regulations and local municipal priorities regarding infrastructure safety, pedestrian protection, and rural economic activity across New Zealand.",
+   "cached": true,
+   "prompt_version": 3,
+   "quality": "ok"
+  },
+  "first_answer_s": null,
+  "cache_hit_s": 0.157029390335083
+ }
+}

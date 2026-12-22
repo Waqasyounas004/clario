@@ -1,0 +1,4 @@
+source,rows,accuracy
+AG News,4464,0.8748
+BBC,309,0.89
+HuffPost,16112,0.7678
